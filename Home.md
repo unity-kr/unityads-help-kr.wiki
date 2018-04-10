@@ -3,7 +3,7 @@
 ### Unity Ads 최신 뉴스
 
 ### 수익화 
-* 시작하기
+* [시작하기](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-Getting-Started)
 * 유니티 통합 가이드
 * iOS(XCode) 통합 가이드
 * Android Studio 통합 가이드
