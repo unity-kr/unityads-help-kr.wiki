@@ -16,7 +16,7 @@
 * IAP Promo 수익화를 위한 팁
 
 ### 광고주
-* 시작하기
+* [시작하기](https://github.com/unity-kr/unityads-help-kr/wiki/Advertising-Getting-Started)
 * 캠페인 구성하기
 * 소재 스펙
 * 캠페인 최적화 하기
