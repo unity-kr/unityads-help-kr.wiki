@@ -47,6 +47,9 @@ Unity Ads는 비딩 플랫폼 입니다. 캠페인의 노출은 eCPM(effective c
 eCPM이 높을수록 더 많은 노출이 되게 됩니다.
 
 ## 새로운 bids 추가 하기
+새로운 bid를 추가하기 위해서는 Bids로 스크롤 내리신 후 ADD를 선택해주세요
+![](https://github.com/Applifier/unity-ads/wiki/advertising/NewBid.png)
+
 
 
 
