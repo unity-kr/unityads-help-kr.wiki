@@ -1,4 +1,52 @@
 # 개요
 이 문서에서는 캠페인의 각각의 셋팅에 대해 종합적으로 알아보겠습니다. 캠페인은 대시보드를 통해 접근 가능 합니다.
 
-# 
+# 소재
+소재는 캠페인의 내용입니다. 이제 하나의 캠페인에 하나 이상의 소재를 사용 할 수 있습니다. 즉, 이는 하나의 캠페인 추가적인 소재를 사용하기 위해서 여러개의 캠페인을 생성할 필요가 없다는 뜻 입니다. 또한 동일한 앱을 대상으로 하는한 여러개의 캠페인에서 동일한 소재를 사용 할수 있습니다.
+주의 : 하나의 캠페인이 여러개의 소재를 갖고 있다면, 알고리즘이 각각의 사용자에게 보여줄 가장 알맞은 소재를 결정합니다.
+
+## 새로운 소재 추가하기
+캠페인 페이지에서 Creative packs 세션에서, Create(혹은 아직 소재가 하나도 존재 하지 않는다면 Create Creative packs)을 선택해주세요
+![](https://github.com/Applifier/unity-ads/wiki/advertising/NewCreatives.png)
+
+소재를 셋팅하기 위해서 하기 목록이 나옵니다.
+1. Creative pack name : 소재의 제목 입니다.
+2. End cards : 광고 마지막에 사용자에게 보여주는 화면으로 광고한 상품을 다운로드 받으라는 행동을 하게끔 합니다. 디바이스의 방향이 다를수 있기 때문에 가로방향과 세로방향의 End cards 모두 요청 됩니다.
+3. Videos : 앱을 마케팅 하기 위한 비디오 소재 입니다. 오직 하나의 비디오만 요청 되기때문에, 각각 방향의 비디오를 모두 올리는 것이 최적화에 더 좋습니다. 만약 두 방향의 소재가 모두 있다면, 유니티 알고리즘이 보여주기에 알맞은 방향으로 선택합니다.
+
+하기의 Creative asset specs 를 봐주세요.
+![](https://github.com/Applifier/unity-ads/wiki/advertising/CreativeSpecs.png)
+
+다 끝나셨으면 Create를 선택해주세요. 이제 새로운 캠페인이 캠페인의 Creative packs 리스트에 Processing 상태로 나타납니다.
+이 상태는 소재가 moderation 과정에 있다는 것을 의미 합니다. (Moderation을 아래에서 봐주세요). 캠페인에 어떤 소재를 포함할지를 선택하여 Assign을 선택헤주세요. 아래방향 화살표를 선택하면 소재의 자세한 사항을 확인 할수 있습니다.
+![](https://github.com/Applifier/unity-ads/wiki/advertising/AssignCreatives.png)
+
+원하시는 만큼 소재를 선택 한 후, save 를 선택해주세요.
+
+## 소재 스펙
+### End cards
+* JPG 혹은 PNG 포맷
+* 가로방향은 800*600(4:3) 픽셀 해상도, 세로방향은 600*800(3:4) 픽셀 해상도
+* (Apple 만) 애플의 요구사항에 따라, ios용 비디오용 end card에는 애플 스토어의 로고 만을 표시 할 것을 추천 드립니다.
+자세한 사항은 [Apple marketing guidelines](https://developer.apple.com/app-store/marketing/guidelines/#badges)를 확인해주세요.
+
+### Videos
+* 30초 이하
+* H.264-encoded MOV, MP4, 혹은 AVI 포맷
+* 가로방향은 16:9 픽셀 비율, 세로방행은 9:16 픽셀 비율
+* 추천하는 파일 사이즈는 10MB 입니다. 최대 파일 사이즈는 100MB 입니다. 비디오는 알맞게 다시 인코딩 됩니다. 최종적으로 사용자에게 보여질 비디오는 사용자의 네트워크 속도와 캐시 셋팅에 따라 최적화 됩니다.
+* (Apple 만) 애플의 요구사항에 따라, 애플 스토어의 로고 만을 표시 할 것을 추천 드립니다.
+자세한 사항은 [Apple marketing guidelines](https://developer.apple.com/app-store/marketing/guidelines/#badges)를 확인해주세요.
+
+## Moderation
+모든 새로운 소재는 실제 캠페인으로 라이브 되기 전에 moderation 프로세스를 거치게 됩니다. 캠페인에 연관된 새로운 소재가 최초로 라이브 되기전에 이러한 리뷰 과정은 자동적으로 시행되게 됩니다. 광고주가 이에 대해 추가적으로 하실 일은 없습니다.
+주의 : 캠페인이 라이브 되기 위해서는 최소한 하나의 승인된 소재가 필요 합니다. 만약 라이브 중인 캠페인에 승인된 소재와 대기중인 소재가 모두 있다면, 대기중인 소재가 승인이 되게 되면, 자동으로 이 소재 역시 진행되게 됩니다.
+
+# Bids
+Unity Ads는 비딩 플랫폼 입니다. 캠페인의 노출은 eCPM(effective cost per thousand impressions)에 따라 결정 되는데, 이는 CVR(video conversion rate from impression to install)과 CPI(cost per install)에 따라 결정됩니다. 
+eCPM이 높을수록 더 많은 노출이 되게 됩니다.
+
+## 새로운 bids 추가 하기
+
+
+
