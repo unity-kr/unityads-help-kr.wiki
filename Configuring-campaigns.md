@@ -50,6 +50,18 @@ eCPM이 높을수록 더 많은 노출이 되게 됩니다.
 새로운 bid를 추가하기 위해서는 Bids로 스크롤 내리신 후 ADD를 선택해주세요
 ![](https://github.com/Applifier/unity-ads/wiki/advertising/NewBid.png)
 
+국가를 선택하기 위해 Search tool을 사용 하거나 혹은 드랍다운 리스트에서 대륙리스트를 확장하여 각 대륙의 국가별 bids를 상세화 할 수 있습니다.
+대륙을 선택하게 되면 해당 대륙의 각 국가별 기본 bids 값이 추가되게 됩니다.(필요하신 경우 bids를 수정 하거나 선택을 제외 할 수 있습니다)
 
+주의 : 각 지역별 평균 단가를 이용하여 기본 가격을 제공합니다. 각 앱의 타입, 마켓팅 전략, 필요에 따라 이를 적절히 수정하시면 됩니다.
+![](https://github.com/Applifier/unity-ads/wiki/advertising/CountryBidSelect.png)
 
+## bids 수정하기
+기존의 bid를 수정 하기 위해서는 Edit를 선택하고 그 후 수정할 bids를 선택해주세요
+![](https://github.com/Applifier/unity-ads/wiki/advertising/EditBid.png)
+
+bid 가격에 마우스를 가져다 대면 edit 아이콘이 나오게 됩니다.(아래 이미지를 확인해주세요) edit icon을 선택 하여 수동으로 새로운 가격을 넣을 수 있습니다.
+![](https://github.com/Applifier/unity-ads/wiki/advertising/SelectBid.png)
+
+국가 혹은 대륙을 선택하여 대량 수정을 할 수 있습니다. Incresae by Percentage를 선택하여 드랍다운 리스트에서 하기 옵션 중에서 선택해주세요.
 
