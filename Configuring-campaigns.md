@@ -64,4 +64,16 @@ bid 가격에 마우스를 가져다 대면 edit 아이콘이 나오게 됩니�
 ![](https://github.com/Applifier/unity-ads/wiki/advertising/SelectBid.png)
 
 국가 혹은 대륙을 선택하여 대량 수정을 할 수 있습니다. Incresae by Percentage를 선택하여 드랍다운 리스트에서 하기 옵션 중에서 선택해주세요.
+* Increase By Percentage : 선택한 모든 bids를 입력한 % 만큼 증가합니다 (예를들어, 25%를 입력하면 $4 bid는 $5 달러가 됩니다)
+* Decrease By Percentage : 선택한 모든 bids를 입력한 % 만큼 감소합니다 (예를들어, 25%를 입력하면 $4 bid는 $3 달러가 됩니다)
+* Increase By Value : 선택한 모든 bids를 입력한 금액 만큼 증가합니다 (예를들어, 1을 입력하면 $4 bid는 $5 달러가 됩니다)
+* Decrease By Value : 선택한 모든 bids를 입력한 금액 만큼 증가합니다 (예를들어, 1을 입력하면 $4 bid는 $3 달러가 됩니다)
+* Change To Value : 선택한 모든 bids를 입력한 금액으로 변경합니다. (예를들어, 1을 입력하면 $4 bid는 $1 달러가 됩니다)
 
+원하시는 새로운 깂을 입력하고 Apply를 선택하시면 모든 선택된 bids에 적용되게 됩니다.
+![](https://github.com/Applifier/unity-ads/wiki/advertising/BulkBidEdit.png)
+
+그리고 Save를 누르면 변경이 모두 적용됩니다
+
+## Bids 삭제 하기
+이미 존재하는 bid를 삭제하기 위해서는 DELETE를 선택 한 후 그리고 삭제할 bid를 선택합니다. Search 기능을 사용하여 나라별 혹은 대륙별로 bid를 선택 할 수 있습니다.
