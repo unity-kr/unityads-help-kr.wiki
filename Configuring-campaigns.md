@@ -77,3 +77,13 @@ bid 가격에 마우스를 가져다 대면 edit 아이콘이 나오게 됩니�
 
 ## Bids 삭제 하기
 이미 존재하는 bid를 삭제하기 위해서는 DELETE를 선택 한 후 그리고 삭제할 bid를 선택합니다. Search 기능을 사용하여 나라별 혹은 대륙별로 bid를 선택 할 수 있습니다.
+![](https://github.com/Applifier/unity-ads/wiki/advertising/DeleteBid.png)
+
+이에 영향 받는 bid는 줄이 그어지게 됩니다. 이를 확인하시고 DELETE를 선택해주세요.
+![](https://github.com/Applifier/unity-ads/wiki/advertising/DeleteBidSelect.png)
+
+# 캠페인 세부 사항
+캠페인 명과 Bid Type을 수정 할 수 있습니다. 현재 지원되는 bid type은 CPI(Cost per install)만 지원 됩니다.
+
+## Budgets
+캠페인 Budget은 마케팅으로 캠페인이 얼만큼을 소비 할수 있는지를 결정 합니다. 기본값은 제한이 없습니다. 만약 budget에 제한을 두고 싶다면,edit icon 을 선택하고 그리고 Limit campaign budget을 선택해주세요. 기존에 존재 하는 budget을 선택하거나 새로운 budget을 생성할 수 있습니다.
