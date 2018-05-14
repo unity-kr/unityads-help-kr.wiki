@@ -87,3 +87,72 @@ bid 가격에 마우스를 가져다 대면 edit 아이콘이 나오게 됩니�
 
 ## Budgets
 캠페인 Budget은 마케팅으로 캠페인이 얼만큼을 소비 할수 있는지를 결정 합니다. 기본값은 제한이 없습니다. 만약 budget에 제한을 두고 싶다면,edit icon 을 선택하고 그리고 Limit campaign budget을 선택해주세요. 기존에 존재 하는 budget을 선택하거나 새로운 budget을 생성할 수 있습니다.
+
+### 새로운 Budget 생성하기
+Choose budget 드랍다운을 선택한 후 Add Budget을 선택해주세요.
+![](https://github.com/Applifier/unity-ads/wiki/advertising/NewBudget.png)
+다음으로 Budget name과 전체 Budget limit를 입력해주세요. 만약 일별 budget 제한을 두고 싶다면, Limit daily budget을 체크 하고 원하는 금액을 입력합니다.
+
+### Budget 수정하기
+edit icon을 선택하고 Choose budget 드라바운에서 수정하고자 하는 budget을 선택합니다. Edit budget을 선택하면 budget editing interface가 나타납니다.
+![](https://github.com/Applifier/unity-ads/wiki/advertising/EditBudgetDetails.png)
+Increase budget by 혹은 Decrease budget by를 선택하여 증감할 금액을 입력해주세요. 금액을 입력하게 되면 남아 있는 budget 결과가 나타나게 됩니다. Save budget을 선택하여 변경사항을 저장 합니다.
+주의 : 하나의 budget을 여러개의 캠페인을 진행할수 있기 때문에, 변경사항은 다른 캠페인에 역시 영향을 미칠수 있다는 것을 기억해야 합니다.
+
+## 스케줄링
+캠페인이 시작 혹은 종료할 특정날을 지정할때 사용합니다. 모든 날짜는 UTC 자정을 기준으로 적용됩니다.
+
+### 시작일 지정하기
+캠페인 시작일을 지정할수 있습니다. 기본값으로 현재 날짜로 셋팅 됩니다. edit 아이콘을 선택하여 특정날짜로 변경 할수 있습니다.
+주의 : 날짜에 관계 없이 캠페인을 진행하기 위해서는 필수사항을 모두 셋팅해야 진행 가능 합니다.
+
+### 종료일 지정하기
+캠페인 종료일을 지정할수 있습니다. 기본값으로 Not set으로 셋팅 됩니다.(캠페인이 무제한 진행되거나 혹은 budget을 모두 사용하거나 혹은 정지하였을때까지 입니다) edit 아이콘을 선택하여 특정날짜로 변경 할수 있습니다.
+![](https://github.com/Applifier/unity-ads/wiki/advertising/Scheduling.png)
+
+## 타겟팅
+디바이스를 타겟팅 하기 위해서 이 세션을 읽어주세요. 특정사항에 맞는 유저만에게 bid 할수 있습니다.
+
+### 인터넷 연결 상태
+edit 아이콘을 선택하고 원하시는 모든 옵션을 선택해주세요(wifi 혹은 celluar). 캠페인을 좀 더 많이 보여주기 위해서 두개 모두를 활성화 할것을 추천 합니다. 그후 변경 사항을 저장하기 위해 save를 선택 합니다.
+
+### OS
+edit 아이콘을 선택하고 최소 OS 버전과 최대 OS 버전을 드랍다운 리스트에서 선택 할수 있습니다.
+(주의 사항 : 앱 스토어의 플랫폼에 따라 os 버전을 선택 할수 있게 됩니다.) 그후 변경 사항을 저장하기 위해 save를 선택 합니다.
+![](https://github.com/Applifier/unity-ads/wiki/advertising/OSTargeting.png)
+
+### 디바이스(Apple 만 적용 가능)
+edit 아이콘을 선택하고 보여줄 iOS 디바이스를 모두 선택 합니다.그 후 변경 사항을 저장하기 위해 save를 선택 합니다.
+
+### Screen size(Google 만 적용)
+edit 아이콘을 선택하고 옵션을 선택해주세요.
+* small (최소 426 x 320 pixels)
+* normal (최소 470 x 320 pixels)
+* large (최소 640 x 480 pixels)
+* xlarge (최소 960 x 720 pixels)
+그 후 변경 사항을 저장하기 위해 save를 선택 합니다.
+
+### Screen Density(Google 만 적용)
+edit 아이콘을 선택하고 옵션을 선택해주세요.
+* Ldpi (120dpi)
+* mdpi (160dpi)
+* hdpi (240dpi)
+* xhdpi (320dpi)
+* xxhdpi (480dpi)
+* xxxhdpi (640dpi)
+그 후 변경 사항을 저장하기 위해 save를 선택 합니다.
+
+## 트래킹 링크
+impression을 트래킹 하기위한 URL을 넣어주세요. 유저가 캠페인과 상호 작용을 할때 이 url을 통해 performance tracking을 할 수 있습니다.
+
+### Start
+광고가 시작하는 시점에 이 이벤트가 보내집니다.
+
+### View
+광고가 종료하는 시점에 이 이벤트가 보내집니다.
+
+### Click
+사용자가 다운로드 버튼을 클릭하였을때 이 이벤트가 보내집니다.
+주의 : Click tracking 링크는 반드시 필요합니다. 하지만 좀 더 높은 전환율을 위해 Start 혹은 View에 impression tracking link를 사용 할 것을 추천 드립니다.
+
+좀 더 자세한 설명은 Server-to-server install tracking 를 참고해주세요.
