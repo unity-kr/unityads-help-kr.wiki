@@ -15,8 +15,7 @@
 | {ifa} (on Android)  | google advertisement ID의 오리지널 형태(소문자) : "b7cd3f27-8064-44b6-b9f6-a7657a5f399d4" 안드로이드에서 과거에 사용되던 android id를 이로 대체 합니다. 이 교체 기간에는 이 두 광고 식별자가 모두 보내져야 합니다.  |
 | {ifa_md5} (on iOS)	  | iOS의 광고식별자(IDFA)의 md5 hashed된 형태, 대문자에서 부터 hashed됩니다."DE7A778EA2B8D2BCA909A860EC705090"  |
 | {ifa_md5} (on Android)  | google advertisement ID의 광고식별자(IDFA)의 md5 hashed된 형태, 소문자에서 부터 hashed됩니다."53E2A8B25482634D1EE14245330AF063"  |
-| {android_id_md5}	  | 안드로이드 디바이스의 android id의 md5 hashed된 형태. 이는 google advertisement id{ifa}가 사용 불가할때(google play service가 설치되지 않은 안드로이드 디바이스)만 사용되어야 합니다. 오직 md5 hashed된 형태만 사용 가능 합니다. 
-예를들어 MD5 ("dc57ba135d7521d8") = "5e0572516f9657268ae0a7ef4f7a5bd1"   |
+| {android_id_md5}	  | 안드로이드 디바이스의 android id의 md5 hashed된 형태. 이는 google advertisement id{ifa}가 사용 불가할때(google play service가 설치되지 않은 안드로이드 디바이스)만 사용되어야 합니다. 오직 md5 hashed된 형태만 사용 가능 합니다. 예를들어 MD5 ("dc57ba135d7521d8") = "5e0572516f9657268ae0a7ef4f7a5bd1"   |
 | {ip}  | 유저의 IP “123.123.123.123″ 이는 정보적인 목절으로만 사용되어야 합니다. 인스톨 트래킹에서 사용자를 구분하는 용도로 사용하면 안됩니다. |
 | {country_code}  | 사용자의 국가 ISO 3166-1 alpha-2 에 따른 분류로 소문자 사용(주의 : gb는 영국입니다.)  |
 | {campaign_id}  | 유니티애즈용 캠페인 아이디 예를들어 "546b9257365339e0031572bd"  |
