@@ -58,7 +58,8 @@ https://postback.unityads.unity3d.com/games/[GAME_ID]/install?advertisingTrackin
 android용 url은
 https://postback.unityads.unity3d.com/games/[GAME_ID]/install?advertisingTrackingId=[YOUR_MACRO_FOR_GOOGLE_AD_ID]
 여기에서 GAME_ID는 해당앱의 Unity ads game id입니다. 이 값은 유니티애즈 대시보드에서 찾으실수 있습니다. Aquire 메뉴 아래 캠페인을 선택하면 게임리스트를 찾을수 있습니다. iTunesID 혹은 google play id를 이 unityads game id에 사용하면 안됩니다.
-### 주의 : 기존 사용자는 postback.unityads.unity3d.com 도메인과 함께 impact.applifier.com 도메인을 사용 할수 있습니다. 하지만 새로운 것으로 이동하는 것을 추천 드립니다.
+### 주의 
+기존 사용자는 postback.unityads.unity3d.com 도메인과 함께 impact.applifier.com 도메인을 사용 할수 있습니다. 하지만 새로운 것으로 이동하는 것을 추천 드립니다.
 
 ## Postback URL Parameters
 Postback url에 포함할수 있는 식별자는 다음과 같습니다. 지원되는 파라메터는 다음과 같습니다.
