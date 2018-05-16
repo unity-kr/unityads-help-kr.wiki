@@ -33,3 +33,35 @@
 | {video_orientation}	  | 소재영상이 보여진 디바이스의 오리엔테이션 : "portrait" or "landscape" 참고 : 이는 유니티 2.0이상 버전에서만 지원됨  |
 | {screen_size}  | 안드로이드 디바이스만 지원됨. 대시보드에서 지원되는 스크린사이즈( small, normal, large or xlarge)에 기반한 스크린 사이즈를 리턴  |
 | {screen_density}  | 안드로이드 디바이스만 지원됨. 대시보드에서 지원되는 화면 해당도(ldpi, mdpi, hdpi, xhdpi, xxhdpi, xxxhdpi)에 기반한 해상도를 리턴  |
+
+## 중요사항
+모든 트래킹 url은 하기 요구사항을 모두 만족해야 합니다. 만약 그렇지 않으면 트래킹이 정상동작 하지 않습니다.
+ * URL과 모든 redirection은 HTTPS를 사용해야 합니다.
+ * URL은 최소한 {ifa}를 포함해야 합니다.
+ * HTTP Redirection은 HTML/Javascript가 아닌 HTTP 3XX code를 통해 이루어져야 합니다. 
+ * URL은 Appstore 혹은 google play 로 Redirect되지 않습니다.
+만약 HTTPS를 지원하지 않는 트래킹 서비스를 사용중이시라면 adops@unity3d.com 로 연락 부탁드립니다.
+
+예를들어 Appsflyer tracking url : 
+https://app.appsflyer.com/id1063631875?idfa={ifa}&c={campaign_name}&af_sub2={source_game_id}&redirect=false
+은 다음과 같이 보내집니다.
+https://app.appsflyer.com/id1063631875?idfa=9C528B70-E96D-4590-8766-2A40ED2B3573&c=Unity_Android_USA_Target&af_sub2=33333&redirect=false
+
+## Impression 혹은 click에 대한 서버의 응답
+트래킹 url은 impression(사용자가 광고를 보았을때) 혹은 click(비디오가 끝난후 사용자가 다운로드 버튼을 눌렀을때)시점에 보내질수 있습니다.
+이 두 경우 모두 url은 앱스토어 혹은 구글 플레이스토어로 리다이렉트되면 안되면 HTTP 200 OK로 응답해야 합니다. Unity ads sdk가 사용자를 스토어 페이즈로 직접 보내 현재 진행중인 게임에서 나가는것을 방지 합니다.
+
+# Postback URL Request
+사용자가 인스톨을 하였을때 보냅니다. 즉 Postback url을 통해 캠페인의 새로운 인스톨을 알립니다. HTTP Get request를 통해 인스톨은 레포트 됩니다.
+iOS용 url은
+https://postback.unityads.unity3d.com/games/[GAME_ID]/install?advertisingTrackingId=[YOUR_MACRO_FOR_IDFA]
+android용 url은
+https://postback.unityads.unity3d.com/games/[GAME_ID]/install?advertisingTrackingId=[YOUR_MACRO_FOR_GOOGLE_AD_ID]
+여기에서 GAME_ID는 해당앱의 Unity ads game id입니다. 이 값은 유니티애즈 대시보드에서 찾으실수 있습니다. Aquire 메뉴 아래 캠페인을 선택하면 게임리스트를 찾을수 있습니다. iTunesID 혹은 google play id를 이 unityads game id에 사용하면 안됩니다.
+### 주의 : 기존 사용자는 postback.unityads.unity3d.com 도메인과 함께 impact.applifier.com 도메인을 사용 할수 있습니다. 하지만 새로운 것으로 이동하는 것을 추천 드립니다.
+
+## Postback URL Parameters
+Postback url에 포함할수 있는 식별자는 다음과 같습니다. 지원되는 파라메터는 다음과 같습니다.
+
+
+
