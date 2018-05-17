@@ -64,5 +64,15 @@ https://postback.unityads.unity3d.com/games/[GAME_ID]/install?advertisingTrackin
 ## Postback URL Parameters
 Postback url에 포함할수 있는 식별자는 다음과 같습니다. 지원되는 파라메터는 다음과 같습니다.
 
+| Key  | 설명 |
+| ------------- | ------------- |
+| advertisingTrackingId (on iOS)  | IDFA의 대문자 형태 : "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX". 모든 인스톨 포스트백에 반드시 필요합니다(이 raw값 형태이거나 혹은 md5 hashed된 값이 반드시 사용되어야 합니다)  |
+| advertisingTrackingIdMD5 (on iOS)  | IDFA값의 md5 hashed된 형태, hashed는 소문자 형태에서 되어야 합니다. 모든 인스톨 포스트백에 반드시 필요합니다(이 raw값 형태이거나 혹은 md5 hashed된 값이 반드시 사용되어야 합니다)  |
+| advertisingTrackingId (on Android)  | Google Advertisement Id의 소문자 형태 : "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxx" 모든 인스톨 포스트백에 반드시 필요합니다(이 raw값 형태이거나 혹은 md5 hashed된 값이 반드시 사용되어야 합니다)   |
+| advertisingTrackingIdMD5 (on Android)  | Google Advertisement Id 소문자 형태에서 md5 hashed된 형태 모든 인스톨 포스트백에 반드시 필요합니다(이 raw값 형태이거나 혹은 md5 hashed된 값이 반드시 사용되어야 합니다)  |
+| gamerId  | 사용자가 Limited Ad Tracking을 on  하였을 경우 인스톨기여를 알기 위해 유니티 애즈 내부적으로 사용되는 구별자. iOS fingerprint를 사용 하는 사용자의 경우 필수 요건   |
+| rawAndroidId  | 기존의 Android Id의  소문자 형태. 추천 하지 않음. 구글 플레이 서비스 가 연동되어 있고 구글 플레이가 인스톨 되어 있는 안드로이드 디바이스에서는 필요하지 않습니다. google advertisement id가 없는 모든 안드로이드 디바이스에서는 반드시 필요 합니다.(이러한 디바이스는 구글 플레이 서비스가 연동되어 있지 않습니다) |
+| androidId | 기존의 Android Id의  md5 hashed 형태. 추천 하지 않음. 구글 플레이 서비스 가 연동되어 있고 구글 플레이가 인스톨 되어 있는 안드로이드 디바이스에서는 필요하지 않습니다. google advertisement id가 없는 모든 안드로이드 디바이스에서는 반드시 필요 합니다.(이러한 디바이스는 구글 플레이 서비스가 연동되어 있지 않습니다)  |
+| attributed | 인스톨이 유니티애즈에서 기여된것 인지 알려주어 과금할 것인지를 알려주는 flag(0혹은1). 기본값은 attributed=1 입니다. attributed=0으로 할 경우 이 사용자의 인스톨에 대해서 인지는 하지만 과금 하지 않습니다. 주의 : 이 파라메터는 Blanket Transmission를 사용할 때만 사용 되어야 합니다. 즉, 광고에 기여한 네트워크에만 인스톨 포스트백을 보내는 것이 아니라 모든 광고 네트워크에 모든 인스톨포스트백을 보낼때 사용합니다.  |
 
 
