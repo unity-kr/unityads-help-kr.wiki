@@ -75,4 +75,38 @@ Postback url에 포함할수 있는 식별자는 다음과 같습니다. 지원�
 | androidId | 기존의 Android Id의  md5 hashed 형태. 추천 하지 않음. 구글 플레이 서비스 가 연동되어 있고 구글 플레이가 인스톨 되어 있는 안드로이드 디바이스에서는 필요하지 않습니다. google advertisement id가 없는 모든 안드로이드 디바이스에서는 반드시 필요 합니다.(이러한 디바이스는 구글 플레이 서비스가 연동되어 있지 않습니다)  |
 | attributed | 인스톨이 유니티애즈에서 기여된것 인지 알려주어 과금할 것인지를 알려주는 flag(0혹은1). 기본값은 attributed=1 입니다. attributed=0으로 할 경우 이 사용자의 인스톨에 대해서 인지는 하지만 과금 하지 않습니다. 주의 : 이 파라메터는 Blanket Transmission를 사용할 때만 사용 되어야 합니다. 즉, 광고에 기여한 네트워크에만 인스톨 포스트백을 보내는 것이 아니라 모든 광고 네트워크에 모든 인스톨포스트백을 보낼때 사용합니다.  |
 
+## Postback URL 응답 형식
+유니티 애즈 인스톨 트래킹 서버로부터의 응담은 JSON형식 입니다. 만약 메시지를 정상적으로 받았다면, 서버는 status fieild에  ok라는 값과 함께 응답 할 것입니다. 서버는 항상 HTTP responce code 형식으로 보냅니다.
+
+만약 포스트백이 성공적으로 전환이 되었다면 install:true 라는 파라메터와 함께 응답합니다. 즉, 이는 과금되는 인스톨 입니다.
+만약 유효한 전환이 아닐경우, 예를들어 이 사용자는 이미 해당 게임을 인스톨 한적 있거나ㅏ 혹은 룩백 윈도우 기간을 지났을 경우 "install":false 로 응답합니다.
+
+예 : 
+{"install":true,"sourceGame":"11007","responseCode":200,"status":"ok"}
+
+만약 status field가 존재 하지 않는다면, 가능한 field error에 가능한 error로 응답 합니다.
+
+주의 사항 : status code는 포스트백이 실제로 과금되는 인스톨인지를 가르키지 않습니다. 이는 메시지를 정상적으로 수신 하고 프로세싱 되었는지만을 가르킵니다. 과금되는 인스톨에 대해서는 "install":true를 확인해야 합니다.
+
+제 3자 인스톨 트래킹 서비스 가이드
+AppsFlyer
+AppsFlyer documentation:
+
+AppsFlyer support
+UnityAds (former Applifier) integration
+Adjust
+Adjust documentation:
+
+Adjust tracker generation
+UnityAds integration
+MobileAppTracking by Tune (previously HasOffers)
+MAT documentation:
+
+Setting up an integrated advertising partner
+TUNE starting guide
+Kochava
+Kochava documentation:
+
+Kochava support
+Create an install campaign
 
