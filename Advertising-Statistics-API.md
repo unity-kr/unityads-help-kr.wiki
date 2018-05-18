@@ -31,15 +31,10 @@ s,spend&apikey=<token>
 |  Campaign |  콤마로 구분된 campaign id |campaigns=[:campaign_id]|
 |  Target game  | 콤마로 구분된 Target game  | targets=[:target_id] | 
 |  Source game |  콤마로 구분된 Source game |sources=[:source_id]|
-|  Ad type | 콤마로 구분된 Ad type  | adTypes=[(video)]
-adTypes=[(playable)]
-adTypes=[(graphic)] | 
+|  Ad type | 콤마로 구분된 Ad type  | adTypes=[(video)] adTypes=[(playable)] adTypes=[(graphic)] | 
 |  Country |  콤마로 구분된 Country |countries=[:country_code]|
-|  Store  | 콤마로 구분된 Store  | stores=[(apple)]
-stores=[(google)]
-stores=[(xiaomi)] | 
-|  Platform |  콤마로 구분된 Platform |platforms=[(ios)]
-platforms=[(android)]|
+|  Store  | 콤마로 구분된 Store  | stores=[(apple)] stores=[(google)] stores=[(xiaomi)] | 
+|  Platform |  콤마로 구분된 Platform |platforms=[(ios)] platforms=[(android)]|
 |  OS version  | 콤마로 구분된 OS version  | osVersions=[:os_version] | 
 |  Creative pack |  콤마로 구분된 Creative pack |campaigns=[:campaign_id]|
 |  Campaign set  | 콤마로 구분된 Creative pack  | creativePack=[:creativePack_id] | 
