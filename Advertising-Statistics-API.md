@@ -39,3 +39,56 @@ s,spend&apikey=<token>
 |  OS version  | 콤마로 구분된 OS version  | osVersions=[:os_version] | 
 |  Creative pack |  콤마로 구분된 Creative pack |campaigns=[:campaign_id]|
 |  Campaign set  | 콤마로 구분된 Creative pack  | creativePack=[:creativePack_id] | 
+
+추가적으로 어떠조건에 의해 데이터를 나누어 콤마리스트를 세분화 할지 정할수 있습니다.
+splitBy=[(campaignSet|creativePack|adType|campaign|target|source|store|country|
+platform|osVersion)]
+
+다음은 콤마로 구분된 필드에 어떠한 것을 보여줄지를 정할수 있습니다.
+fields=[(timestamp|campaignSet|creativePack|adType|campaign|target|source|store
+|country|platform|osVersion|starts|views|clicks|installs|spend)] (default:all)
+
+주의 : 필드 파라메터를 생략하게 될 경우 모든 필드를 나타나게 합니다.
+
+# 응답
+다음과 같이 분류된 데이터가 csv포맷 형식으로 리턴 됩니다.
+ * 콤마(,) : field를 분류
+ * 마침표(.) : 소수점을 의미
+ * 따옴표("")는 텍스트 필드를 의미
+ * 새로운줄 문자는 필드내에서 라인을 구별합니다.
+
+# 데이터 나누기
+campaignSet 데이터를 나누면 두가지 필드로 나누어집니다.
+* campaign set id
+* campaign set name
+
+campaign 데이터를 나누면 두가지 필드로 나누어집니다.
+* campaign id
+* campaign name
+
+target 데이터를 나누면 세가지 필드로 나누어집니다.
+* target id
+* target store id
+* target name
+
+주의 : 데이터를 너무 많은 조건으로 나누게 되면 Querying API에 응답하는데 시간이 오래 걸리게 됩니다. 이를 피하기 위해서는 source와 country로 데이터를 나눌때는 한번에 기간 하루만을 query할 것을 추천 드립니다.
+
+# 예제 응답
+$ curl -L
+"https://stats.unityads.unity3d.com/organizations/:organizationId/reports/acquisitions?split
+By=campaignSet,country&fields=timestamp,campaignSet,country,clicks,installs,spend&apik
+ey=<token>"
+timestamp,campaign set id,campaign set name,country,clicks,installs,spend
+2013-03-01T00:00:00.000Z,50ed569d57fe1f324a15fbf7,"Campaign set #5",AU,71,30,45
+2013-03-01T00:00:00.000Z,50ed569d57fe1f324a15fbf7,"Campaign set #5",CA,129,88,132
+CONFIDENTIAL, Unity Technologies 2017
+Advertiser Stats API
+2013-03-01T00:00:00.000Z,50ed569d57fe1f324a15fbf7,"Campaign set
+#5",US,1745,855,1282.5
+2013-03-01T00:00:00.000Z,50eeb7339e10c9d21c0225cb,"Campaign set
+#6",AT,39,19,28.5
+2013-03-01T00:00:00.000Z,50eeb7339e10c9d21c0225cb,"Campaign set #6",AU,16,10,15
+2013-03-01T00:00:00.000Z,50eeb7339e10c9d21c0225cb,"Campaign set
+#6",BE,209,120,180
+
+
