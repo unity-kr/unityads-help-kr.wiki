@@ -26,7 +26,7 @@ s,spend&apikey=<token>
 # 파라메터
 다음 파라메터는 request data에서 기간과 범위를 정의해 줍니다.
 |  필터 | 설명 | 예제 |
-| ------------- | ------------- |
+| ------------- | ------------- | ------------- |
 |  Campaign set  | 콤마로 구분된 campaign set id  | campaignSets=[:campaign_set_id] | 
 |  Campaign |  콤마로 구분된 campaign id |campaigns=[:campaign_id]|
 |  Target game  | 콤마로 구분된 Target game  | targets=[:target_id] | 
