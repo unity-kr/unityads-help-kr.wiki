@@ -45,9 +45,11 @@ Asset Package를 통합 통합에 앞서서, 아래 이미지와 같이 Unity Ad
 # 광고 보여주기
 서비스를 활성화한 상태에서, 어떤 스크립트에서라도 광고를 보여주기위해 코드를 구현할 수 있습니다.
 1. 스크립트 헤더에 Unity Ads namespace인 UnityEngine.Advertisements를 정의합니다.
+
 ```using UnityEngine.Advertisements;```
 
 2. 광고를 보여주기위해 Show()를 호출 합니다.
+
 ```Advertisement.Show()```
 
 # 사용자에게 광고시청에 대한 보상하기
