@@ -45,10 +45,10 @@ Asset Package를 통합 통합에 앞서서, 아래 이미지와 같이 Unity Ad
 # 광고 보여주기
 서비스를 활성화한 상태에서, 어떤 스크립트에서라도 광고를 보여주기위해 코드를 구현할 수 있습니다.
 1. 스크립트 헤더에 Unity Ads namespace인 UnityEngine.Advertisements를 정의합니다.
-  using UnityEngine.Advertisements;
+```using UnityEngine.Advertisements;```
 
 2. 광고를 보여주기위해 Show()를 호출 합니다.
-  Advertisement.Show()
+```Advertisement.Show()```
 
 # 사용자에게 광고시청에 대한 보상하기
 사용자에게 광고 시청에 대한 보상을 주는 것은 사용자 참여를 증가시켜 더 높은 수익을 창출 합니다. 예를들어 사용자에게 게임내 통화,소모품,추가적인 게임 기회등을 줄 수 있습니다.
@@ -59,7 +59,7 @@ Asset Package를 통합 통합에 앞서서, 아래 이미지와 같이 Unity Ad
 3. Show() 호출시 "rewardedVideo"를 placement id로 사용하여 광고를 스킵하지 못하게 합니다.
 
 참고 : placement에 대한 자세한 정보는 Unity Ads Documentation에서 확인 가능 합니다.
-
+```
 void ShowRewardedVideo ()
 {
     ShowOptions options = new ShowOptions();
@@ -81,7 +81,7 @@ void HandleShowResult (ShowResult result)
         Debug.LogError("Video failed to show");
     }
 }
-
+```
 # 보상형 광고 버튼 예제 코드
 보상형 광고 버튼을 생성하기 위해서 아래 코드를 사용하세요. 보여줄 광고가 있는한 버튼을 누르면 광고가 보여지게 됩니다.
 
@@ -90,7 +90,7 @@ void HandleShowResult (ShowResult result)
 3. script를 열은 후 하기 코드를 추가 합니다.
 
 주의 : 만약 엔진에 포함된 Ads SDK를 사용한다면 ONLY NECESSARY FOR ASSET PACKAGE INTEGRATION으로 표기된 두 부분을 지워야 합니다.
-
+```
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.Advertisements;
@@ -148,7 +148,7 @@ public class UnityAdsButton : MonoBehaviour
         }
     }
 }
-
+```
 4. 유니티 에디터에서 Play를 눌러 광고를 테스트 합니다.
 
 추가적인 가이드를 위해서는 Unity Ads Forum을 확인해주세요
