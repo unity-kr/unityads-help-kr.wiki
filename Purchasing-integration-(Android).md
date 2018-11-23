@@ -4,25 +4,25 @@
 
 이 가이드는 네이티브 Android 앱 개발 등에서 Android Studio 프로젝트에 Unity Ads를 통합하는 방법을 소개합니다.
 
-최신 Unity Ads는 여기에서 다운로드할 수 있습니다.
+최신 Unity Ads는 [여기](https://github.com/Unity-Technologies/unity-ads-android/releases)에서 다운로드할 수 있습니다.
 
-YouTube에서 Android 동영상 튜토리얼(6:57)을 이용할 수 있습니다.
+[YouTube](https://www.youtube.com/watch?v=MNdJ0KWlYPw)에서 Android 동영상 튜토리얼(6:57)을 이용할 수 있습니다.
 
-예제 프로젝트는 GitHub에서 찾을 수 있습니다.
+예제 프로젝트는 [GitHub](https://github.com/Unity-Technologies/unity-ads-android/tree/master/app)에서 찾을 수 있습니다.
 
 ## 목차:
-- 빠른 시작 가이드
-  - Dashboard 사용
-  - 통합 가이드
-- 고급 가이드
+- [빠른 시작 가이드](https://unityads.unity3d.com/help/android/legacy-integration-android#quickstart-guide)
+  - [Dashboard 사용](https://unityads.unity3d.com/help/android/legacy-integration-android#create-a-new-game-project-in-the-unity-ads-dashboard)
+  - [통합 가이드](https://unityads.unity3d.com/help/android/legacy-integration-android#integrate-unity-ads-in-android-studio)
+- [고급 가이드](https://unityads.unity3d.com/help/android/legacy-integration-android#unity-ads-android-advanced-guides)
 
 # 빠른 시작 가이드
 [![](https://img.youtube.com/vi/MNdJ0KWlYPw/0.jpg)](https://www.youtube.com/watch?v=MNdJ0KWlYPw)
 ## Unity Ads Dashboard에서 게임 프로젝트 생성
 
-UDN 계정을 이용하여 Unity Ads Dashboard에 로그인하십시오.
+UDN 계정을 이용하여 [Unity Ads Dashboard](https://operate.dashboard.unity3d.com/)에 로그인하십시오.
 
-* 아직 UDN 계정이 없다면 여기에서 가입하세요.
+* 아직 UDN 계정이 없다면 [여기](https://id.unity.com/)에서 가입하세요.
 
 Dashboard에서 새로운 게임 프로젝트를 생성하십시오.
 
@@ -50,9 +50,9 @@ Dashboard에서 새로운 게임 프로젝트를 생성하십시오.
   - `import com.unity3d.ads.UnityAds;`
 6. Android Studio에서 필요한 콜백 메서드를 생성할 수 있도록 클래스에 `implements IUnityAdsListener`를 추가합니다.
 7. `IUnityAdsListener`를 구현하는 activity 내에서 `UnityAds.initialize(this, gameId, this)`를 호출하여 Unity Ads를 초기화합니다. 여기에서 `gameId`는 Android 플랫폼의 게임 ID에 설정된 문자열 값이며 [Developer Dashboard](https://operate.dashboard.unity3d.com/)의 프로젝트에서 확인할 수 있습니다.
-_**참고**: Unity Ads는 단 한 번만 초기화됩니다. SDK 2.0은 더욱 견고한 네트워크 재시도 로직을 갖추었습니다. 따라서 네트워크 연결이 없는 환경에서도 안전하게 초기화할 수 있습니다. SDK는 네트워크를 이용할 수 있을 때 광고를 요청합니다._
+  _**참고**: Unity Ads는 단 한 번만 초기화됩니다. SDK 2.0은 더욱 견고한 네트워크 재시도 로직을 갖추었습니다. 따라서 네트워크 연결이 없는 환경에서도 안전하게 초기화할 수 있습니다. SDK는 네트워크를 이용할 수 있을 때 광고를 요청합니다._
 8. 다음으로 아래 코드는 기본값 플레이스먼트의 광고를 표시합니다.
-`if (UnityAds.isReady()) { UnityAds.show(this); }`
+  `if (UnityAds.isReady()) { UnityAds.show(this); }`
 
 Unity Ads SDK 2.0은 각각의 show 메서드가 호출될 때 activity 인자를 받습니다. 위 예제의 `this`가 이에 해당합니다.
 
