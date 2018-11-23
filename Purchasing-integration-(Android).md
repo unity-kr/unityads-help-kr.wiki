@@ -11,10 +11,10 @@ YouTube에서 Android 동영상 튜토리얼(6:57)을 이용할 수 있습니다
 예제 프로젝트는 GitHub에서 찾을 수 있습니다.
 
 ## 목차:
-* 빠른 시작 가이드
-* * Dashboard 사용
-* * 통합 가이드
-* 고급 가이드
+- 빠른 시작 가이드
+ - Dashboard 사용
+ - 통합 가이드
+- 고급 가이드
 
 # 빠른 시작 가이드
 [![](https://img.youtube.com/vi/MNdJ0KWlYPw/0.jpg)](https://www.youtube.com/watch?v=MNdJ0KWlYPw)
