@@ -42,7 +42,7 @@ iOS
 그림!!!
 
 Android
-1.	게임의 Android 매니페스트(UnityAdsARConfigManifest.zip에 포함된 AndroidManifest.xml 파일 참조)에 다음을 ```ruby추가합니다```.
+1.	게임의 Android 매니페스트(UnityAdsARConfigManifest.zip에 포함된 AndroidManifest.xml 파일 참조)에 다음을 추가합니다.
 
 ```ruby
 // Manifest level
