@@ -49,13 +49,14 @@ Dashboard에서 새로운 게임 프로젝트를 생성하십시오.
 * * `import com.unity3d.ads.IUnityAdsListener;`
 * * `import com.unity3d.ads.UnityAds;`
 6. Android Studio에서 필요한 콜백 메서드를 생성할 수 있도록 클래스에 `implements IUnityAdsListener`를 추가합니다.
-7. `IUnityAdsListener`를 구현하는 activity 내에서 `UnityAds.initialize(this, gameId, this)`를 호출하여 Unity Ads를 초기화합니다. 여기에서 `gameId`는 Android 플랫폼의 게임 ID에 설정된 문자열 값이며 [Developer Dashboard](https://operate.dashboard.unity3d.com/)의 프로젝트에서 확인할 수 있습니다._**참고**: Unity Ads는 단 한 번만 초기화됩니다. SDK 2.0은 더욱 견고한 네트워크 재시도 로직을 갖추었습니다. 따라서 네트워크 연결이 없는 환경에서도 안전하게 초기화할 수 있습니다. SDK는 네트워크를 이용할 수 있을 때 광고를 요청합니다._
+7. `IUnityAdsListener`를 구현하는 activity 내에서 `UnityAds.initialize(this, gameId, this)`를 호출하여 Unity Ads를 초기화합니다. 여기에서 `gameId`는 Android 플랫폼의 게임 ID에 설정된 문자열 값이며 [Developer Dashboard](https://operate.dashboard.unity3d.com/)의 프로젝트에서 확인할 수 있습니다.
+_**참고**: Unity Ads는 단 한 번만 초기화됩니다. SDK 2.0은 더욱 견고한 네트워크 재시도 로직을 갖추었습니다. 따라서 네트워크 연결이 없는 환경에서도 안전하게 초기화할 수 있습니다. SDK는 네트워크를 이용할 수 있을 때 광고를 요청합니다._
 8. 다음으로 아래 코드는 기본값 플레이스먼트의 광고를 표시합니다.
 `if (UnityAds.isReady()) { UnityAds.show(this); }`
 
 Unity Ads SDK 2.0은 각각의 show 메서드가 호출될 때 activity 인자를 받습니다. 위 예제의 `this`가 이에 해당합니다.
 
-다른 플레이스먼트의 광고 표시하기 등 API에 관한 자세한 내용은 Unity Ads Android API 레퍼런스를 참조하시기 바랍니다. Unity Ads SDK를 개별 프로젝트에 구현하는 예제는 예제 애플리케이션을 참조하십시오.
+다른 플레이스먼트의 광고 표시하기 등 API에 관한 자세한 내용은 [Unity Ads Android API 레퍼런스](https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_android_api_reference)를 참조하시기 바랍니다. Unity Ads SDK를 개별 프로젝트에 구현하는 예제는 [예제 애플리케이션](https://github.com/Unity-Technologies/unity-ads-android/blob/master/app/src/main/java/com/unity3d/ads/example/UnityAdsExample.java)을 참조하십시오.
 
 ## Android Studio를 사용하지 않는 통합
 
@@ -67,11 +68,11 @@ Unity Ads SDK 2.0은 각각의 show 메서드가 호출될 때 activity 인자�
 
 # Unity Ads Android 고급 가이드
 
-* API 레퍼런스
-* * 오류
-* * 종료 상태
-* * 플레이스먼트 상태
-* 중재 네트워크 가이드
-* 서버 간 콜백
+* [API 레퍼런스](https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_android_api_reference)
+* * [오류](https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_android_api_errors)
+* * [종료 상태](https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_android_api_finishstates)
+* * [플레이스먼트 상태](https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_android_api_placementstates)
+* [중재 네트워크 가이드](https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_metadata_mediation)
+* [서버 간 콜백](https://unityads.unity3d.com/help/resources/s2s-redeem-callbacks)
 
 추가 질문은 [\*\*unityads-support@unity3d.com\*\*](mailto:unityads-support@unity3d.com)으로 문의해 주세요.
