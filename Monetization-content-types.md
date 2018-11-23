@@ -1,0 +1,1 @@
+# Monetization content types
