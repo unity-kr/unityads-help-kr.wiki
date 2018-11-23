@@ -45,7 +45,7 @@
 * [캠페인 최적화 하기](https://github.com/unity-kr/unityads-help-kr/wiki/Optimizing-Campaigns)
 * [Server to Server 설치 트래킹](https://github.com/unity-kr/unityads-help-kr/wiki/Server-to-Server-(S2S)-Install-Tracking)
 * [광고 통계 API](https://github.com/unity-kr/unityads-help-kr/wiki/Advertising-Statistics-API)
-* 광고주 자주 묻는 질문
+* [광고주 자주 묻는 질문](https://github.com/unity-kr/unityads-help-kr/wiki/Advertising-FAQs)
 
 ### 도와주세요
 * 연락처
