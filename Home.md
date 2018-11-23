@@ -41,7 +41,7 @@
 * [시작하기](https://github.com/unity-kr/unityads-help-kr/wiki/Advertising-Getting-Started)
 * [캠페인 구성하기](https://github.com/unity-kr/unityads-help-kr/wiki/Configuring-campaigns)
 * [소재 스펙](https://github.com/unity-kr/unityads-help-kr/wiki/Creative-asset-specs)
-* 비디오 광고 우수 활용 사례
+* [비디오 광고 우수 활용 사례](https://github.com/unity-kr/unityads-help-kr/wiki/Video-advertisement-best-practices)
 * [캠페인 최적화 하기](https://github.com/unity-kr/unityads-help-kr/wiki/Optimizing-Campaigns)
 * [Server to Server 설치 트래킹](https://github.com/unity-kr/unityads-help-kr/wiki/Server-to-Server-(S2S)-Install-Tracking)
 * [광고 통계 API](https://github.com/unity-kr/unityads-help-kr/wiki/Advertising-Statistics-API)
