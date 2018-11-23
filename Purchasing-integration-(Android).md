@@ -26,7 +26,7 @@ UDN 계정을 이용하여 Unity Ads Dashboard에 로그인하십시오.
 
 Dashboard에서 새로운 게임 프로젝트를 생성하십시오.
 
-> ### 참고: 특별히 미국의 아동 및 청소년을 대상으로 개발하는 게임이 아니라면 "_targets children under 13(13세 미만 어린이용)_” 옵션을 OFF로 설정하십시오. 전 연령에서 이용할 수 있는 게임은 COPPA 규제 기능을 사용할 필요가 없습니다.
+> #### 참고: 특별히 미국의 아동 및 청소년을 대상으로 개발하는 게임이 아니라면 "_targets children under 13(13세 미만 어린이용)_” 옵션을 OFF로 설정하십시오. 전 연령에서 이용할 수 있는 게임은 COPPA 규제 기능을 사용할 필요가 없습니다.
 
 게임 프로젝트를 선택하여 (7자리) **Game ID**(게임 ID)를 찾으십시오. 이 번호를 이용하여 Unity Ads를 활성화할 수 있습니다.
 
@@ -37,7 +37,7 @@ Dashboard에서 새로운 게임 프로젝트를 생성하십시오.
 
 설정 탭에서 for each game ID(각 게임 ID마다) 테스트 모드를 사용하십시오.
 
-> ### Apple/Play Store Game ID > Settings > Test mode: Force ON
+> #### Apple/Play Store Game ID > Settings > Test mode: Force ON
 
 ## Android Studio에서 Unity Ads 통합:
 
