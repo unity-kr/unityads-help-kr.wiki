@@ -46,8 +46,8 @@ Dashboard에서 새로운 게임 프로젝트를 생성하십시오.
 3. 새로운 모듈을 추가하고 **unity-ads.aar**을 임포트합니다. "unity-ads" 등 모듈의 이름을 지정합니다.
 4. 앱의 Module Settings를 열고 "unity-ads” 모듈을 종속 관계로 추가합니다.
 5. Java Activity 파일에 다음 임포트 구문을 추가합니다.
-* * `import com.unity3d.ads.IUnityAdsListener;`
-* * `import com.unity3d.ads.UnityAds;`
+  - `import com.unity3d.ads.IUnityAdsListener;`
+  - `import com.unity3d.ads.UnityAds;`
 6. Android Studio에서 필요한 콜백 메서드를 생성할 수 있도록 클래스에 `implements IUnityAdsListener`를 추가합니다.
 7. `IUnityAdsListener`를 구현하는 activity 내에서 `UnityAds.initialize(this, gameId, this)`를 호출하여 Unity Ads를 초기화합니다. 여기에서 `gameId`는 Android 플랫폼의 게임 ID에 설정된 문자열 값이며 [Developer Dashboard](https://operate.dashboard.unity3d.com/)의 프로젝트에서 확인할 수 있습니다.
 _**참고**: Unity Ads는 단 한 번만 초기화됩니다. SDK 2.0은 더욱 견고한 네트워크 재시도 로직을 갖추었습니다. 따라서 네트워크 연결이 없는 환경에서도 안전하게 초기화할 수 있습니다. SDK는 네트워크를 이용할 수 있을 때 광고를 요청합니다._
@@ -68,11 +68,11 @@ Unity Ads SDK 2.0은 각각의 show 메서드가 호출될 때 activity 인자�
 
 # Unity Ads Android 고급 가이드
 
-* [API 레퍼런스](https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_android_api_reference)
-* * [오류](https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_android_api_errors)
-* * [종료 상태](https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_android_api_finishstates)
-* * [플레이스먼트 상태](https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_android_api_placementstates)
-* [중재 네트워크 가이드](https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_metadata_mediation)
-* [서버 간 콜백](https://unityads.unity3d.com/help/resources/s2s-redeem-callbacks)
+- [API 레퍼런스](https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_android_api_reference)
+  - [오류](https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_android_api_errors)
+  - [종료 상태](https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_android_api_finishstates)
+  - [플레이스먼트 상태](https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_android_api_placementstates)
+- [중재 네트워크 가이드](https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_metadata_mediation)
+- [서버 간 콜백](https://unityads.unity3d.com/help/resources/s2s-redeem-callbacks)
 
 추가 질문은 [\*\*unityads-support@unity3d.com\*\*](mailto:unityads-support@unity3d.com)으로 문의해 주세요.
