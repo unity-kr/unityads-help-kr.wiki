@@ -53,3 +53,24 @@ Android
 
 
 
+
+
+
+다음 예제에서는 [`Monetization` API](https://unityads.unity3d.com/help/unity/integration-guide-unity#monetization)(권장)를 사용하여 PlacementContent 오브젝트를 가져오고 AR 광고를 표시합니다.
+
+
+
+
+## 테스트
+참고로 AR 콘텐츠는 유니티 서버에서 직접 로드되기 때문에 AR 광고는 테스트 모드가 아닌 프로덕션 모드에서만 작동합니다. 통합 테스트용 AR 캠페인은 AR 콘텐츠의 최종 품질을 반영하지 못할 수 있습니다. 
+
+테스트 시, 다음의 게임 ID와 플레이스먼트 ID 조합을 사용할 수 있습니다.
+
+| 플랫폼 | Game ID	| 플레이스먼트 ID |
+| - | - | - |
+| iOS | 	1767349	| arPlacement |
+| Android	| 2085042 | arPlacement |
+
+게임을 퍼블리시하기 전에 테스트 게임 ID와 플레이스먼트 ID를 실제 프로덕션 ID로 반드시 변경해야 합니다.
+
+
