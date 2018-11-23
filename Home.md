@@ -35,7 +35,7 @@
 * [AR 광고 통합](https://github.com/unity-kr/unityads-help-kr/wiki/AR-ads-integration)
 * [Cross-Promotions](https://github.com/unity-kr/unityads-help-kr/wiki/Cross-Promotions)
 * [인앱구매 Promo](https://github.com/unity-kr/unityads-help-kr/wiki/IAP-Promo)
-* [Natve Promo](https://unityads.unity3d.com/help/beta/native-promo)
+* [Natve Promo](https://github.com/unity-kr/unityads-help-kr/wiki/Native-Promo)
 
 ### 광고주
 * [시작하기](https://github.com/unity-kr/unityads-help-kr/wiki/Advertising-Getting-Started)
