@@ -121,7 +121,7 @@ void OnClosed ();
 void OnClicked ();
 ```
  
-[맨 위로](https://unityads.unity3d.com/help/beta/native-promo#overview)
+[맨 위로](#top)
 
 ## iOS 개발자(Objective-C)
 ### 구현
@@ -225,7 +225,7 @@ Promo가 표시될 때 이 함수를 호출합니다. 프로모션 에셋을 표
 -(void) promoDidClick;
 ```
 
-[맨 위로](https://unityads.unity3d.com/help/beta/native-promo#overview)
+[맨 위로](#top)
 
 ## Android(Java)
 ### 구현
@@ -331,4 +331,4 @@ public void onClicked
 public void promoClicked;
 ```
 
-[맨 위로](https://unityads.unity3d.com/help/beta/native-promo#overview)
+[맨 위로](#top)
