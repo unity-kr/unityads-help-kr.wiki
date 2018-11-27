@@ -45,7 +45,7 @@ Unity Ads가 활성화된 모든 프로젝트는 ‘`video`’(비보상형) 및
 2. 새로운 모듈을 추가하고 _unity-ads.aar_ 파일을 임포트합니다. “unity-ads" 등 모듈의 이름을 지정합니다.
 3. 프로젝트 화면에서 모듈을 오른쪽 클릭한 다음 **Open Module Settings** > **app**을 선택하고 "unity-ads" 모듈을 종속 관계로 추가합니다.
 4. Java Activity 파일에 다음 임포트 구문을 추가합니다.
-```javascript
+```java
 import com.unity3d.services.IUnityServicesListener;
 import com.unity3d.services.monetization.UnityMonetization;
 ```
@@ -63,7 +63,7 @@ SDK를 초기화하려면, 해당 플랫폼의 프로젝트에 있는 게임 ID�
 ![](https://github.com/Applifier/unity-ads/wiki/android/GameID.png)
  
 게임 스크립트에서 `initialize` 메서드를 호출하여 게임 런타임 수명주기의 초반에, 광고 표시 시점 이전에 SDK를 초기화하십시오. 예를 들면 다음과 같습니다.
-```javascript
+```java
 @Override
 protected void onCreate (Bundle savedInstanceState) {
     super.onCreate (savedInstanceState);
@@ -77,7 +77,7 @@ protected void onCreate (Bundle savedInstanceState) {
 
 ###기본(비보상형) 광고 구현
 [`PlacementContent`](https://unityads.unity3d.com/help/android/integration-guide-android#placementcontent)는 수익화 콘텐츠를 나타내며 플레이스먼트에서 표시할 수 있는 오브젝트입니다. 자세한 내용은 [콘텐츠 유형](https://unityads.unity3d.com/help/resources/content-types) 및 [개인화 플레이스먼트](https://unityads.unity3d.com/help/monetization/placements#personalized-placements)를 참조하세요. 표시할 준비가 된 콘텐츠를 [`getPlacementContent`](https://unityads.unity3d.com/help/android/integration-guide-android#getplacementcontent) 함수로 가져와 [`show`](https://unityads.unity3d.com/help/android/integration-guide-android#show) 함수로 표시하십시오. 예를 들면 다음과 같습니다.
-```javascript
+```java
 @Override
     public void showAds (View view) {
 
@@ -108,7 +108,7 @@ protected void onCreate (Bundle savedInstanceState) {
 
 #### 스크립트에 콜백 메서드 추가
 show 함수는 SDK가 [`FinishState`](https://unityads.unity3d.com/help/android/integration-guide-android#finishstate) 열거형을 반환하는 데 사용하는 [`onAdsFinished`](https://unityads.unity3d.com/help/android/integration-guide-android#onadsfinished) 콜백 메서드를 받습니다. 이 결과는 플레이어가 광고를 끝까지 시청했는지 아니면 건너뛰었는지를 나타냅니다. 이 정보를 이용하여 각 시나리오별로 핸들링 방법에 관해 커스텀 함수를 작성하십시오. 예를 들면 다음과 같습니다.
-```javascript
+```java
 @Override
 public void onAdFinished (String s, UnityAds.FinishState finishState) {
     if (finishState == UnityAds.FinishState.COMPLETED) {
@@ -121,7 +121,7 @@ public void onAdFinished (String s, UnityAds.FinishState finishState) {
 
 ### 보상형 광고 버튼 코드 예제
 다음 예제는 게임 내 특정 지점에서 `PlacementContent`를 표시할 준비가 되었는지 점검하는 과정을 보여 줍니다. 또 다른 방법으로는, 콘텐츠를 이용할 수 있는 시점을 알리는 리스너를 구현할 수도 있습니다.
-```javascript
+```java
 public class MainActivity extends AppCompatActivity implements View.OnClickListener, IUnityServicesListener, IShowAdListener {
     private Button rewardedAdsButton;
     private String unityGameID = "1234567";
@@ -171,7 +171,7 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
 
 #### 스크립트 구현
 게임 스크립트에서 [`UnityBanners`](https://unityads.unity3d.com/help/android/integration-guide-android#unitybanners) API를 임포트한 뒤에 SDK에 콜백을 제공할 수 있는 [`IUnityBannerListener`](https://unityads.unity3d.com/help/android/integration-guide-android#iunitybannerlistener) 클래스를 구현할 수 있습니다. 그리고 [`loadBanner`](https://unityads.unity3d.com/help/android/integration-guide-android#loadbanner) 및 [`destroy`](https://unityads.unity3d.com/help/android/integration-guide-android#destroy) 함수를 사용하여 배너를 표시하거나 숨길 수 있습니다. 다음 스크립트 샘플은 배너 광고를 표시하는 구현 예제입니다. 
-```javascript
+```java
 public class UnityBannerExample extends Activity {
     private View bannerView;
     private Button bannerButton;
@@ -282,7 +282,7 @@ public class UnityBannerExample extends Activity {
 ### `UnityServices`
 #### `Initialize`
 런타임 시 게임에서 Unity Ads를 초기화합니다. 오류를 방지하려면 초기화는 게임 런타임 수명주기의 초반에, 가능하다면 부팅 시점에 수행하는 것이 좋습니다. 초기화는 광고 표시 시점 이전에 이루어져야 합니다.
-```javascript
+```java
 public static void initialize (final Activity activity, final String gameId, final IUnityMonetizationListener listener, final boolean testMode);
 ```
 
@@ -290,7 +290,7 @@ public static void initialize (final Activity activity, final String gameId, fin
 
 #### `getDebugMode` 및 `setDebugMode`
 게임이 테스트 모드 상태인지 확인하거나 설정하는 메서드입니다.
-```javascript
+```java
 public static boolean getDebugMode ();
 
 public static void setDebugMode (boolean debugMode);
@@ -300,7 +300,7 @@ public static void setDebugMode (boolean debugMode);
 
 #### `isSupported`
 현재 장치가 Unity Ads를 지원하는지 확인합니다.
-```javascript
+```java
 public static boolean isSupported ();
 ```
 
@@ -308,13 +308,13 @@ public static boolean isSupported ();
 
 #### `getVersion`
 이 Unity Ads SDK의 문자열 버전을 반환합니다.
-```javascript
+```java
 public static String getVersion ();
 ```
  
 #### `isInitialized`
 Unity Ads가 초기화되었는지 확인합니다. 초기화 문제 디버그 시 유용할 수 있습니다.
-```javascript
+```java
 public static boolean isInitialized ();
 ```
 
@@ -325,13 +325,13 @@ Unity Ads가 초기화되었다면 `true`를, 그렇지 않으면 `false`를 반
 
 #### `setListener`
 `PlacementContent` 콜백 이벤트에 대한 `IUnityMonetizationListener`를 설정합니다.
-```javascript
+```java
 public static void setListener (IUnityMonetizationListener listener);
 ```
 
 #### `getListener`
 `PlacementContent` 콜백 이벤트에 대한 현재 `IUnityMonetizationListener` 리스너를 반환합니다.
-```javascript
+```java
 public static IUnityMonetizationListener getListener ();
 ```
 
@@ -345,7 +345,7 @@ public static IUnityMonetizationListener getListener ();
 이 함수는 준비된 `PlacementContent` 오브젝트의 상태가 새로고침으로 인해 변경된 시간을 알립니다. 
 
 `IUnityMonetizationListener` 구현 예제
-```javascript
+```java
 private class UnityMonetizationListener implements IUnityMonetizationListener {
 
     @Override
@@ -380,18 +380,18 @@ private class UnityMonetizationListener implements IUnityMonetizationListener {
  
 #### `isReady`
 해당 플레이스먼트에 `PlacementContent` 오브젝트가 준비되었는지 확인합니다. 콘텐츠가 준비된 경우 `true`를, 그렇지 않으면 `false`를 반환합니다.
-```javascript
+```java
 public static boolean isReady (String placementId);
 ```
 
 #### `getPlacementContent`
 해당 플레이스먼트에 준비된 `PlacementContent`를 반환합니다. 준비된 콘텐츠가 없다면 `null`을 반환합니다.
-```javascript
+```java
 public static PlacementContent getPlacementContent (String placementId);
 ```
 
 이 함수를 확장하여 반환된 `PlacementContent`를 특정 유형으로 형변환할 수 있습니다. 반환된 콘텐츠가 다른 유형일 경우 `null`을 반환합니다.
-```javascript
+```java
 public static <T extends PlacementContent> T getPlacementContent (String placementId, Class<T> asClass);
 ```
 
@@ -402,13 +402,13 @@ public static <T extends PlacementContent> T getPlacementContent (String placeme
 
 #### `isReady`
 이 함수는 PlacementContent가 표시할 준비가 되었을 때 true를, 그렇지 않으면 false를 반환합니다.
-```javascript
+```java
 public boolean isReady ();
 ```
  
 #### `getType`
 이 기능은 표시할 수 있는 `PlacementContent`의 유형을 반환합니다. 
-```javascript
+```java
 public String getType ();
 ```
  
@@ -425,7 +425,7 @@ public String getType ();
 
 #### `isRewarded`
 이 함수는 `PlacementContent`가 보상형인 경우 `true`를, 그렇지 않으면 `false`를 반환합니다. 
-```javascript
+```java
 public boolean isRewarded ();
 ```
 
@@ -434,7 +434,7 @@ public boolean isRewarded ();
 
 #### `show`
 이 함수는 이용할 수 있는 `ShowAdPlacementContent`를 표시합니다. `IShowAdListener` 인터페이스를 구현하면 이 함수가 각 광고 [`FinishState`](https://unityads.unity3d.com/help/android/integration-guide-android#finishstate)에 응답하는 방법을 정의할 수 있습니다.
-```javascript
+```java
 public void show (Activity activity, IShowAdListener listener);
 ```
 
@@ -443,7 +443,7 @@ public void show (Activity activity, IShowAdListener listener);
 
 #### `onAdsFinished`
 이 메서드를 구현하면 광고를 끝까지 시청했는지, 건너뛰었는지, 아니면 오류가 나서 중단되었는지에 대한 핸들링 로직을 제공할 수 있습니다.
-```javascript
+```java
 void onAdFinished (String placementId, UnityAds.FinishState withState);
 ```
 
@@ -457,7 +457,7 @@ void onAdFinished (String placementId, UnityAds.FinishState withState);
 `ERROR` | 광고를 로드하지 못했습니다.
 
 `onAdsFinished` 구현 예제
-```javascript
+```java
 @Override
 public void onAdFinished (String s, UnityAds.FinishState finishState) {
     Log.d ("PlacementId: " + s + " " + finishState);
@@ -490,13 +490,13 @@ public void onAdFinished (String s, UnityAds.FinishState finishState) {
 
 #### `destroy`
 배너 광고를 파기하고 Activity 계층 구조에서 제거한 다음 플레이어에게 숨깁니다.
-```javascript
+```java
 public static void destroy ();
 ```
 
 #### `setBannerListener` 및 `getBannerListener`
 Unity Ads가 배너 콜백을 전송할 수 있도록 지정된 `IUnityBannerListener`를 설정하거나 가져옵니다.
-```javascript
+```java
 public static void setBannerListener (IUnityBannerListener listener);
 
 public static IUnityBannerListener getBannerListener ();
@@ -507,42 +507,42 @@ public static IUnityBannerListener getBannerListener ();
 
 `onUnityBannerLoaded`
 이 콜백은 배너 광고가 로드되고 표시 준비가 되었을 때 작동합니다. 여기에서 view는 view 계층 구조에 배치되는 View입니다.
-```javascript
+```java
 void onUnityBannerLoaded (String placementId, View view);
 ```
 
 `onUnityBannerUnloaded`
 이 콜백은 파기 시 작동하여, 배너가 완전히 파기되었고 레퍼런스를 제거할 수 있음을 알립니다(예: `onUnityBannerLoaded`에 제공된 view 제거).
-```javascript
+```java
 void onUnityBannerUnloaded (String placementId);
 ```
 
 `onUnityBannerShow`
 이 콜백은 배너 광고가 view 계층 구조에 들어갔고 플레이어에게 보일 때 작동합니다.
-```javascript
+```java
 void onUnityBannerShow (String placementId);
 ```
 
 `onUnityBannerHide`
 이 콜백은 배너 광고가 view 계층 구조에서 제거되거나 창 변경으로 인해 플레이어에게 숨겨질 때 작동합니다.
-```javascript
+```java
 void onUnityBannerHide (String placementId);
 ```
 
 `onUnityBannerClick`
 이 콜백은 플레이어가 배너 광고를 클릭했을 때 작동합니다.
-```javascript
+```java
 void onUnityBannerClick (String placementId);
 ```
 
 `onUnityBannerError`
 이 콜백은 SDK에 오류가 발생했을 때 작동합니다. 기본적으로 모든 오류가 기록되지만 이 메서드는 디버깅 시 추가적인 도움을 제공할 수 있습니다. 또한 이 콜백을 사용하여 다른 오류 시나리오의 통계를 수집할 수도 있습니다.
-```javascript
+```java
 void onUnityBannerError (String message);
 ```
 
 `IUnityBannerListener` 구현 예제
-```javascript
+```java
 final IUnityBannerListener unityBannerListener = new UnityBannerListener ();
 
 UnityBanners.setBannerListener (unityBannerListener);
