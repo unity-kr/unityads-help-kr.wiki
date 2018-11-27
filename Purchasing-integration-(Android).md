@@ -123,7 +123,7 @@ protected void onCreate (Bundle savedInstanceState) {
 }
 ```
 
-[맨 위로](https://unityads.unity3d.com/help/android/purchasing-integration-android#overview)
+[맨 위로](#top)
 
 ## Android API
 ### `UnityPurchasing`
