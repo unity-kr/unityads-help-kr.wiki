@@ -23,7 +23,7 @@
 2. 새로운 모듈을 추가하고 _unity-ads.aar_ 파일을 임포트합니다. “unity-ads" 등 모듈의 이름을 지정합니다.
 3. 프로젝트 화면에서 모듈을 오른쪽 클릭한 다음 **Open Module Settings** > **app**을 선택하고 "unity-ads" 모듈을 종속 관계로 추가합니다.
 4. Java Activity 파일에 다음 임포트 구문을 추가합니다.
-```javascript
+```java
 import com.unity3d.services.IUnityServicesListener;
 import com.unity3d.services.monetization.UnityMonetization;
 ```
@@ -44,7 +44,7 @@ import com.unity3d.services.monetization.UnityMonetization;
 ### 코드 수정
 #### 구매 어댑터 구현
 게임 스크립트에서 `com.unity3d.services.purchasing.core.IPurchasingAdapter` 인터페이스를 포함한 뒤에 구매 어댑터를 구현하는 클래스를 생성할 수 있습니다. 두 가지 함수, `retrieveProducts` 및 `onPurchase`를 사용하여 구매 어댑터에서 사용할 게임 로직을 정의할 수 있습니다. 이들 메서드는 `IPurchasingAdapter`를 사용하는 클래스가 필요합니다. SDK가 제품 거래를 관리할 때 필요에 맞게 호출하려면 이를 구현해야 합니다.
-```javascript
+```java
 import com.unity3d.services.purchasing.core.IPurchasingAdapter;
 
 private class UnityPurchasingAdapter implements IPurchasingAdapter {
@@ -68,7 +68,7 @@ SDK는 `retrieveProducts`를 호출하여 이용할 수 있는 제품의 목록�
 거래가 실패하면 [`TransactionError`](https://unityads.unity3d.com/help/android/purchasing-integration-android#transactionerror) 오브젝트를 사용하여 리스너의 `onTransactionError` 함수를 호출합니다.
 
 `IPurchasingAdapter` 구현 예제
-```javascript
+```java
 import com.unity3d.services.purchasing.core.IPurchasingAdapter;
 
 private class UnityPurchasingAdapter implements IPurchasingAdapter {
@@ -111,7 +111,7 @@ private class UnityPurchasingAdapter implements IPurchasingAdapter {
 구매 어댑터를 구현했다면 `setAdapter` 메서드를 사용하여 레퍼런스를 제공해야 합니다. 마지막으로, 해당 플랫폼에서 프로젝트의 게임 ID를 이용하여 SDK를 [초기화](https://unityads.unity3d.com/help/android/integration-guide-android#initialize)해야 합니다. ID는 [Developer Dashboard](https://operate.dashboard.unity3d.com/)의 **Operate** 탭에서 프로젝트를 선택한 다음, 왼쪽 내비게이션에서 **Monetization** > **Platforms**를 선택하여 찾을 수 있습니다. 
 
 오류를 방지하려면 게임 런타임 수명주기에서 최대한 이른 시점에 이 호출을 구현하는 것이 좋습니다. 예를 들면 다음과 같습니다.
-```javascript
+```java
 @Override
 protected void onCreate (Bundle savedInstanceState) {
     super.onCreate (savedInstanceState);
@@ -128,7 +128,7 @@ protected void onCreate (Bundle savedInstanceState) {
 ## Android API
 ### `UnityPurchasing`
 구매 어댑터를 관리하는 정적인 클래스이며 SDK가 커스텀 IAP 구현으로부터 정보를 가져올 때 필요로 하는 인터페이스입니다. [Unity Ads SDK 3.0+](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123)를 설치하고 `com.unity3d.services.purchasing.core.IPurchasingAdapter interface`를 포함시켜 필요한 API에 액세스하십시오.
-```javascript
+```java
 public class UnityPurchasing {    
     public static void setAdapter (IPurchasingAdapter adapter);
     public static IPurchasingAdapter getAdapter ();
@@ -137,7 +137,7 @@ public class UnityPurchasing {
 
 #### `IPurchasingAdapter`
 구현하여 SDK에 다시 전달하는 어댑터입니다. 
-```javascript
+```java
 public interface IPurchasingAdapter {
     void retrieveProducts (IRetrieveProductsListener listener);
     void onPurchase (String productID, ITransactionListener listener, Map<String, Object> extras);
@@ -146,7 +146,7 @@ public interface IPurchasingAdapter {
 
 #### `retrieveProducts`
 SDK는 이를 호출하여 이용할 수 있는 제품의 목록을 가져옵니다. 
-```javascript
+```java
 void retrieveProducts (IRetrieveProductsListener listener);
 ```
 
@@ -155,7 +155,7 @@ void retrieveProducts (IRetrieveProductsListener listener);
 `IRetrieveProductsListener`
 
 `IPurchasingAdapter`를 통해서 SDK가 다시 전달하는 오브젝트의 인터페이스입니다. 
-```javascript
+```java
 public interface IRetrieveProductsListener {
     void onProductsRetrieved (List<Product> availableProducts);
 }
@@ -165,7 +165,7 @@ public interface IRetrieveProductsListener {
 SDK로 IAP 제품을 등록합니다. IAP 제품을 `UnityMonetization.Product` 오브젝트로 전환하도록 구현해야 합니다. 각 제품마다 최소 `productID`, `localizedPriceString`, `productType`, `isoCurrencyCode` 및 `localizedTitle` 문자열이 필요합니다. 제품 프로퍼티에 대한 자세한 내용은 아래 섹션의 [**제품**](https://unityads.unity3d.com/help/android/purchasing-integration-android) 클래스 세부 내용을 참조하세요. 
 
 `retrieveProducts` 함수를 구현한 아래 예제를 참조하시기 바랍니다.
-```javascript
+```java
 @Override
 public void retrieveProducts (IRetrieveProductsListener listener) {
     listener.onProductsRetrieved (Arrays.asList (Product.newBuilder ()
@@ -196,7 +196,7 @@ SDK가 수익화를 최적화하는 데 사용하는 오브젝트로 전환된 I
 `withProductType` | `String` | Unity는 “Consumable(소모품)”과 “Non-Consumable(비소모품)”, 그리고 “Subscription(구독)” 제품 유형을 지원합니다.
 
 다음 함수를 이용하여 제품 프로퍼티를 가져올 수 있습니다.
-```javascript
+```java
 public String getProductId ();
 public String getLocalizedTitle ();
 public String getLocalizedPriceString ();
@@ -210,13 +210,13 @@ public String getProductType ();
 
 #### `onPurchase`
 사용자가 프로모션 에셋의 구매하기 버튼을 클릭하면 SDK는 이 함수를 호출합니다. Unity는 구매된 제품의 ID를 인앱 구매 시스템에 전달합니다. 구매 성공 또는 실패 핸들링은 인앱 구매 구현 방식에 따라 달라집니다.
-```javascript
+```java
 public void onPurchase (String productID, ITransactionListener listener, Map<String, Object> extras)
 ```
 
 `ITransactionListener`
 `IPurchasingAdapter`를 통해서 SDK가 다시 전달하는 오브젝트의 인터페이스입니다. 
-```javascript
+```java
 public interface ITransactionListener {
     void onTransactionComplete (TransactionDetails details);
     void onTransactionError (TransactionError error, String message);
@@ -230,7 +230,7 @@ public interface ITransactionListener {
 실패한 거래를 핸들링하는 커스텀 게임 로직입니다. 함수는 거래 실패의 소스를 식별하는 [`TransactionError`](https://unityads.unity3d.com/help/android/purchasing-integration-android#transactionerror) 오브젝트를 받습니다.
 
 `onPurchase` 구현 예제
-```javascript
+```java
 @Override
 public void onPurchase (String productID, ITransactionListener listener, Map<String, Object> extras) {
     thirdPartyPurchasing.purchase (productId); // Generic developer purchasing function
@@ -266,7 +266,7 @@ SDK가 수익화를 최적화하는 데 사용하는 오브젝트로 전환된 I
 `withIsoCurrency` | `String` | 제품의 현지 화폐의 [ISO 코드](https://en.wikipedia.org/wiki/ISO_4217)입니다.
 
 다음 함수를 이용하여 제품 프로퍼티를 가져올 수 있습니다.
-```javascript
+```java
 public String getProductId ();
 public String getTransactionId ();
 public String getReceipt ();
@@ -276,7 +276,7 @@ public String getCurrency ();
  
 `TransactionError`
 거래 실패 사유를 나타내는 열거형입니다.
-```javascript
+```java
 public enum TransactionError {
     ITEM_UNAVAILABLE
     NETWORK_ERROR
@@ -295,13 +295,13 @@ public class UnityAnalytics { }
 
 #### `onItemAcquired`
 플레이어가 게임 내 리소스를 확보할 때 이 이벤트를 호출합니다. 
-```javascript
+```java
 public static void onItemAcquired (String transactionContext, Float amount, String itemId, Float balance, String itemType, String level, String transactionId, AcquisitionType acquisitionType);
 ```
  
 #### `onItemSpent`
 플레이어가 게임 내 리소스를 소모할 때 이 이벤트를 호출합니다.
-```javascript
+```java
 public static void onItemSpent (String transactionContext, Float amount, String itemId, Float balance, String itemType, String level, String transactionId, AcquisitionType acquisitionType);
 ```
 
@@ -319,14 +319,14 @@ public static void onItemSpent (String transactionContext, Float amount, String 
 이 이벤트는 SDK가 Promo를 표시할 최적의 시점을 인지하도록 교육하고 지원합니다. 다음 예제를 한 번 살펴보도록 하겠습니다.
 
 플레이어가 300 Gold Coins를 구매하고 250 Gold Coins를 소비한 경우에 금화의 보유액이 감소했으므로, 데이터 모델은 Gold Coins를 더 획득할 수 있는 Promo를 표시하기에 적합한 시점이라고 판단할 수 있습니다. 
-```javascript
+```java
 UnityAnalytics.onItemAcquired ("3rd level store", 300.0f, "300goldCoins", 300.0f, "in-game-currency", "3", "ABCD", AcquisitionType.PREMIUM);
 
 UnityAnalytics.onItemSpent ("4th level store", 250.0f, "250goldCoins", 50.0f, "in-game-currency", "4", "EFGH", AcquisitionType.PREMIUM);
 ```
 
 플레이어가 100마리의 Cows를 팔아서 400마리의 Pigs를 받았다면 데이터 모델은 줄어든 Cows를 보충할 수 있는 Promo를 표시하기에 적합한 시점이라고 판단할 수 있습니다.
-```javascript
+```java
 UnityAnalytics.onItemAcquired ("Newbie Bazaar", 400.0f, "400pigs", 400.0f, "in-game-currency", "newbieBazaar", "ABCD", AcquisitionType.SOFT);
 
 UnityAnalytics.onItemSpent ("Newbie Bazaar", 100.0f, "100cows", 0.0f, "in-game-currency", "newbieBazaar", "EFGH", AcquisitionType.SOFT);
@@ -334,19 +334,19 @@ UnityAnalytics.onItemSpent ("Newbie Bazaar", 100.0f, "100cows", 0.0f, "in-game-c
 
 #### `onLevelFail`
 플레이어가 게임 내에서 레벨을 통과하지 못했을 때 이 함수를 호출합니다. 데이터 모델은 이를 사용하여 플레이어가 다음 번 플레이할 때 레벨을 통과하는 데 도움이 될 수 있는 제품의 Promo를 표시할 수 있습니다.
-```javascript
+```java
 public static void onLevelFail (Integer levelIndex);
 ```
 
 #### `onLevelUp`
 플레이어가 게임 내에서 레벨을 완료했을 때 이 함수를 호출합니다. `onLevelFail`과 함께 사용 시, 사용자가 어느 레벨에서 고전하는지 그리고 각 레벨에서 효과적으로 제공할 수 있는 Promo가 무엇인지를 데이터 모델이 간파할 수 있습니다.
-```javascript
+```java
 public static void onLevelUp (Integer newLevelIndex);
 ```
 
 #### `AcquisitionType`
 열거형 자료로 아이템이 `SOFT`(게임 내 화폐)인지 아니면 `PREMIUM`(현실 세계 화폐)인지를 나타냅니다.
-```javascript
+```java
 public enum AcquisitionType {
     SOFT,
     PREMIUM;
