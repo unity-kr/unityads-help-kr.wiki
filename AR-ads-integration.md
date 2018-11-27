@@ -4,10 +4,10 @@
 ## 개요
 AR(증강 현실)은 물리적인 세계에 직접적으로 디지털 콘텐츠를 통합하여, 상호작용할 수 있는 온전한 몰입형 경험을 플레이어에게 제공합니다. 이를 통해 플레이어는 기억에 남을 색다른 순간을 경험하는 동시에 자신만의 이야기를 만들어 가며 강력한 주체감을 느낄 수 있습니다. 아래 세부 단계를 따라 프로젝트에 AR 광고를 통합할 수 있습니다.
 
-1.	에셋 스토어에서 [최신 SDK](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123)를 다운로드 및 설치합니다.
-2.	기기 카메라 허용 설정에 액세스할 수 있도록 [프로젝트를 구성합니다](https://unityads.unity3d.com/help/beta/ar-ads#configuring-a-unity-project).
-3.	AR 콘텐츠를 받아서 표시할 수 있도록 [플레이스먼트를 생성](https://unityads.unity3d.com/help/beta/ar-ads#implementing-a-dedicated-placement)하고 관련 스크립트도 생성합니다.
-4.	[유니티 광고 팀에 문의](https://unityads.unity3d.com/help/beta/ar-ads#enabling-ar-content-through-unity)하여 프로젝트의 AR 광고를 활성화합니다. 
+1. 에셋 스토어에서 [최신 SDK](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123)를 다운로드 및 설치합니다.
+2. 기기 카메라 허용 설정에 액세스할 수 있도록 [프로젝트를 구성합니다](https://unityads.unity3d.com/help/beta/ar-ads#configuring-a-unity-project).
+3. AR 콘텐츠를 받아서 표시할 수 있도록 [플레이스먼트를 생성](https://unityads.unity3d.com/help/beta/ar-ads#implementing-a-dedicated-placement)하고 관련 스크립트도 생성합니다.
+4. [유니티 광고 팀에 문의](https://unityads.unity3d.com/help/beta/ar-ads#enabling-ar-content-through-unity)하여 프로젝트의 AR 광고를 활성화합니다. 
 
 ## 요구 사항
 Unity Project에 AR 광고를 구현하려면 다음의 요구 사항을 충족해야 합니다.
@@ -81,10 +81,10 @@ allprojects {
 ```
 
 # 구현
-##전용 플레이스먼트 구현
+## 전용 플레이스먼트 구현
 AR 콘텐츠 전용 플레이스먼트를 구현하십시오. Dashboard는 현재 AR 콘텐츠 활성화를 지원하지 않습니다. 대신에 쉽게 식별할 수 있는 플레이스먼트 ID(‘arPlacement’ 권장)를 사용하여 다른 콘텐츠에는 사용하지 않을 [플레이스먼트를 구성](https://unityads.unity3d.com/help/monetization/placements)할 수 있습니다. 마지막 설정 단계에서는 [유니티에 문의하여 해당 플레이스먼트의 AR 콘텐츠를 사용할 수 있도록](https://unityads.unity3d.com/help/beta/ar-ads#enabling-ar-content-through-unity) 요청하십시오.
 
-##플레이스먼트 스크립트 수정
+## 플레이스먼트 스크립트 수정
 전용 AR 플레이스먼트 스크립트에서, 플레이스먼트 로직을 다음과 같이 구성하십시오.
 
   - 전용 AR 플레이스먼트를 채우는 데 이용할 수 있는 AR 콘텐츠가 있는지 확인합니다.
@@ -95,7 +95,7 @@ AR 콘텐츠 전용 플레이스먼트를 구현하십시오. Dashboard는 현�
 
 ## Unity 개발자(C#)
 다음 예제에서는 [`Monetization` API](https://unityads.unity3d.com/help/unity/integration-guide-unity#monetization)(권장)를 사용하여 `PlacementContent` 오브젝트를 가져오고 AR 광고를 표시합니다.
-```javascript
+```java
 using UnityEngine;
 using UnityEngine.Monetization;
 
@@ -125,7 +125,7 @@ public class ARTest : MonoBehaviour {
 **Note**: For more information on implementing a callback handler, see documentation on C# Ads integration.
 
 아니면 다음의 예제처럼 [`Advertisement`](https://docs.unity3d.com/2018.1/Documentation/ScriptReference/Advertisements.Advertisement.html) API를 사용하여 AR 광고를 표시할 수도 있습니다.
-```javascript
+```java
 if (Advertisement.IsReady ("arPlacement")) {
    ShowOptions so = new ShowOptions ();
    so.resultCallback = MyARAdCallbackHandler;
@@ -157,7 +157,7 @@ if (Advertisement.IsReady ("arPlacement")) {
 }
 ```
 아니면 다음의 예제처럼 [`UnityAds`](https://unityads.unity3d.com/help/ios/legacy-integration-ios) API를 사용하여 AR 광고를 표시할 수도 있습니다.
-```javascript
+```java
 if ([UnityAds isReady: @"arPlacement"]) {
     [UnityAds show: self placementId: @"arPlacement"];
 } else if ([UnityAds isReady: @"video"]) {
@@ -207,7 +207,7 @@ protected void showAdIfReady() {
 }
 ```
 아니면 다음의 예제처럼 [`UnityAds`](https://unityads.unity3d.com/help/android/legacy-integration-android) API를 사용하여 AR 광고를 표시할 수도 있습니다.
-```javascript
+```java
 String arPlacementId = "arPlacement";
 String interstitialPlacementId = "video";
 
