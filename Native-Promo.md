@@ -89,7 +89,7 @@ Unity IAP 제품 오브젝트
 `PromoMetadata`
 이 프로퍼티는 어댑터를 통해서 전달되는 `PromoAdPlacementContent` 오브젝트에 대한 정보를 포함합니다.
 
-```javascript
+```java
 public struct PromoMetadata {
     public Product premiumProduct;
 }
@@ -99,25 +99,25 @@ public PromoMetadata metadata { get; };
 
 예를 들면 다음과 같습니다. 
 
-```javascript
+```java
 string cc = nativePromoAdapter.metadata.premiumProduct.isoCurrencyCode;
 ```
 
 #### `OnShown`
 Promo가 표시될 때 이 함수를 호출합니다. 프로모션 에셋을 표시하는 커스텀 메서드가 포함되어야 합니다.
-```javascript
+```java
 void OnShown ();
 ```
 
 #### `OnClosed`
 플레이어가 Promo 상품을 닫을 때 이 함수를 호출합니다. 
-```javascript
+```java
 void OnClosed ();
 ```
 
 #### `OnClicked`
 플레이어가 버튼을 클릭하여 제품을 구매할 때 이 함수를 호출합니다. 이를 통해 구매 플로가 시작됩니다. 
-```javascript
+```java
 void OnClicked ();
 ```
  
@@ -184,7 +184,7 @@ Unity IAP 제품 오브젝트
 
 #### `initWithPromo`
 이 함수를 통해서 `UMONPromoAdPlacementContent` 오브젝트를 전달하여 새로운 `UMONNativePromoAdapter`를 생성합니다.
-```javascript
+```java
 -(instancetype) initWithPromo: (UMONPromoAdPlacementContent *) promo;
 ```
 
@@ -193,7 +193,7 @@ Unity IAP 제품 오브젝트
 
 `UMONPromoMetaData`
 이 프로퍼티는 어댑터를 통해서 전달되는 `UMONPromoAdPlacementContent` 오브젝트에 대한 정보를 포함합니다.
-```javascript
+```java
 @interface UMONPromoAdPlacementContent: UMONShowAdPlacementContent
 
 -(instancetype) initWithPlacementId: (NSString *) placementId withParams: (NSDictionary *) params;
@@ -205,7 +205,7 @@ Unity IAP 제품 오브젝트
 
 #### `promoDidShow`
 Promo가 표시될 때 이 함수를 호출합니다. 프로모션 에셋을 표시하는 커스텀 메서드가 포함되어야 합니다.
-```javascript
+```java
 -(void) promoDidShow;
 
 -(void) promoDidShow: (UMONNativePromoShowType) showType;
@@ -215,13 +215,13 @@ Promo가 표시될 때 이 함수를 호출합니다. 프로모션 에셋을 표
 
 #### `promoDidClose`
 플레이어가 Promo 상품을 닫을 때 이 함수를 호출합니다. 
-```javascript
+```java
 -(void) promoDidClose;
 ```
 
 #### `promoDidClick`
 플레이어가 버튼을 클릭하여 제품을 구매할 때 이 함수를 호출합니다. 이를 통해 구매 플로가 시작됩니다. 
-```javascript
+```java
 -(void) promoDidClick;
 ```
 
@@ -301,19 +301,19 @@ Unity IAP 제품 오브젝트
 
 #### `NativePromoAdapter`
 이 델리게이트는 사용자의 프로모션 에셋 상호작용을 위한 액세스 메서드를 제공합니다. 이 메서드를 사용하여 커스텀 메서드에서 전달하고 예상 행동을 정의할 수 있습니다. `PromoAdPlacementContent` 오브젝트를 `NativePromoAdapter` 함수를 통해 전달하여 새로운 어댑터를 생성합니다. 예를 들면 다음과 같습니다.
-```javascript
+```java
 final NativePromoAdapter nativePromoAdapter = new NativePromoAdapter (placementContent);
 ```
 
 `PromoMetaData`
 이 프로퍼티는 어댑터를 통해서 전달되는 `PromoAdPlacementContent` 오브젝트에 대한 정보를 포함합니다.
-```javascript
+```java
 public PromoMetadata getMetadata ();
 ```
 
 #### `onShown`
 Promo가 표시될 때 이 함수를 호출합니다. 프로모션 에셋을 표시하는 커스텀 메서드가 포함되어야 합니다.
-```javascript
+```java
 public void onShown (NativePromoShowType type);
 ```
 
@@ -321,13 +321,13 @@ public void onShown (NativePromoShowType type);
 
 #### `onClosed`
 플레이어가 Promo 상품을 닫을 때 이 함수를 호출합니다. 
-```javascript
+```java
 public void onClicked
 ```
 
 #### `onClicked`
 플레이어가 버튼을 클릭하여 제품을 구매할 때 이 함수를 호출합니다. 이를 통해 구매 플로가 시작됩니다. 
-```javascript
+```java
 public void promoClicked;
 ```
 
