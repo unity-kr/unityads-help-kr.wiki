@@ -276,7 +276,7 @@ public class UnityBannerExample extends Activity {
 - Ads와 IAP Promo가 준비되었다면 [개인화 플레이스먼트](https://unityads.unity3d.com/help/monetization/placements#personalized-placements)를 사용하여 광고와 IAP 전략을 강화하고 전체 게임의 수익 상승을 노려 보세요.
 - 여기 [베스트 프랙티스](https://unityads.unity3d.com/help/resources/best-practices) 가이드를 통해서 효율적인 광고를 설계하는 원리와 방법을 이해할 수 있습니다.
 
-[맨 위로](https://unityads.unity3d.com/help/android/integration-guide-android#overview)
+[맨 위로](#top)
 
 ## Android API 레퍼런스
 ### `UnityServices`
@@ -585,4 +585,4 @@ private class UnityBannerListener implements IUnityBannerListener {
 }
 ```
 
-[맨 위로](https://unityads.unity3d.com/help/android/integration-guide-android#overview)
+[맨 위로](#top)
