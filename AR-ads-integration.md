@@ -122,7 +122,7 @@ public class ARTest : MonoBehaviour {
     }
 }
 ```
-**Note**: For more information on implementing a callback handler, see documentation on C# Ads integration.
+**참고**: 콜백 핸들러 구현에 대한 자세한 정보는 C# 광고 통합 참고 [문서](https://unityads.unity3d.com/help/unity/integration-guide-unity#adding-a-callback-method-to-your-script)를 참조하세요.
 
 아니면 다음의 예제처럼 [`Advertisement`](https://docs.unity3d.com/2018.1/Documentation/ScriptReference/Advertisements.Advertisement.html) API를 사용하여 AR 광고를 표시할 수도 있습니다.
 ```java
