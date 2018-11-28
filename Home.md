@@ -19,8 +19,8 @@
 
 ### Android
 * [Android 통합 가이드](https://github.com/unity-kr/unityads-help-kr/wiki/Android-integration-guide)
-* [구매 통함 (Android)](https://github.com/unity-kr/unityads-help-kr/wiki/Purchasing-integration-(Android))
-* [(구버전) Android 통합 가이드](https://github.com/unity-kr/unityads-help-kr/wiki/Purchasing-integration-(Android))
+* [구매 통합 (Android)](https://github.com/unity-kr/unityads-help-kr/wiki/Purchasing-integration-(Android))
+* [(구버전) Android 통합 가이드](https://github.com/unity-kr/unityads-help-kr/wiki/(Legacy)-Android-integration-guide)
 
 ### 자료
 * [대시보드 사용 가이드](https://github.com/unity-kr/unityads-help-kr/wiki/Dashboard-guide)
