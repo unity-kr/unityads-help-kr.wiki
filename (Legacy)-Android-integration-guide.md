@@ -75,4 +75,4 @@ Unity Ads SDK 2.0은 각각의 show 메서드가 호출될 때 activity 인자�
 - [중재 네트워크 가이드](https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_metadata_mediation)
 - [서버 간 콜백](https://unityads.unity3d.com/help/resources/s2s-redeem-callbacks)
 
-추가 질문은 [\*\*unityads-support@unity3d.com\*\*](mailto:unityads-support@unity3d.com)으로 문의해 주세요.
+추가 질문은 [**unityads-support@unity3d.com**](mailto:unityads-support@unity3d.com)으로 문의해 주세요.
