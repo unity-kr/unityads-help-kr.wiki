@@ -12,8 +12,8 @@
 ## 구현
 다음은 C#을 사용하는 Unity 개발자를 위한 지침입니다. 
 
-•	Objective-C를 사용하는 iOS 개발자 분들은 [여기](https://unityads.unity3d.com/help/ios/purchasing-integration-ios)를 클릭하세요. 
-•	Java를 사용하는 Android 개발자 분들은 [여기](https://unityads.unity3d.com/help/android/purchasing-integration-android)를 클릭하세요. 
+-	Objective-C를 사용하는 iOS 개발자 분들은 [여기](https://unityads.unity3d.com/help/ios/purchasing-integration-ios)를 클릭하세요. 
+-	Java를 사용하는 Android 개발자 분들은 [여기](https://unityads.unity3d.com/help/android/purchasing-integration-android)를 클릭하세요. 
 
 ### Unity Ads 설치
 에셋 스토어에서 Unity Ads 최신 버전을 [다운로드](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123)하여 사용하시기 바랍니다. 구매 통합을 위해 `Monetization` API에 액세스하려면 SDK 3.0 또는 이상 버전이 필요합니다.
