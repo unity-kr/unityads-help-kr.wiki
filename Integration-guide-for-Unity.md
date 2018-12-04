@@ -367,7 +367,7 @@ public struct ShowAdCallbacks {
 `public static void Load (string placementID, BannerLoadOptions options)` | 특정 플레이스먼트 ID로 배너 광고를 로드하지만 로드 성공 시 [`loadCallback`](https://unityads.unity3d.com/help/unity/integration-guide-unity#bannerloadoptions)을 작동시키고 로드 실패 시 [`errorCallback`](https://unityads.unity3d.com/help/unity/integration-guide-unity#bannerloadoptions) 콜백을 작동시킵니다.
 `public static bool isLoaded ()` | 콘텐츠를 성공적으로 로드했고 표시할 준비가 되었는지 확인합니다.
 
-`BannerLoadOptions`
+##### `BannerLoadOptions`
 
 배너 로딩 시 SDK에 이벤트를 알릴 수 있도록 이 옵션을 SDK로 전달하여 돌려줍니다.
 
@@ -386,7 +386,7 @@ public struct ShowAdCallbacks {
 `public static void Show (string placementID)` | 특정 플레이스먼트 ID로 콜백 없이 배너 광고를 표시합니다.
 `public static void Show (string placementID, BannerLoadOptions options)` | 특정 플레이스먼트 ID로 배너 광고를 표시하지만 콘텐츠가 보일 때 [`showCallback`](#banneroptions)을, 콘텐츠가 숨겨져 있을 때 [`hideCallback`](#banneroptions)을 작동시킵니다.
 
-`BannerOptions`
+##### `BannerOptions`
 배너 내에서 SDK에 이벤트를 알릴 수 있도록 이 옵션을 SDK로 전달하여 돌려줍니다.
 
 콜백 | 설명
