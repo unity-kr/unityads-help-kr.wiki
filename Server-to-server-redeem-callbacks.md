@@ -113,7 +113,7 @@ Duplicate order
 
 #### `node.js`의 콜백 예제
 다음 예제는 `node.js` + express를 사용하여 서명을 검증하는 방법을 보여줍니다.
-```java
+```javascript
 // NODE.js S2S callback endpoint sample implementation
 // Unity Ads
 
