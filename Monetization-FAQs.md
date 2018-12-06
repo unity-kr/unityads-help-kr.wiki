@@ -3,7 +3,7 @@
 #### [어느 Unity 버전을 사용해야 하나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-Getting-Started)
 #### [왜 게임에서 광고가 보이지 않나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-FAQ-Answer#왜-게임에서-광고가-보이지-않나요?)
 #### [어째서 한 번에 2~3개의 광고만 보이나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-statistics#채우기-비율)
-#### [현재 Unity Ads를 사용하는 게임은 무엇인가요?](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-FAQ-Answer#사례-연구-및-참고-자료)
+#### [현재 Unity Ads를 사용하는 게임은 무엇인가요?](https://github.com/unity-kr/unityads-help-kr/wiki/Best-practices-guide#사례-연구-및-참고-자료)
 #### [광고 플레이스먼트를 사용해서 다른 게임을 홍보할 수 있나요?](https://unityads.unity3d.com/help/beta/cross-promotions)
 #### [게임에서 특정 유형의 광고를 차단할 수 있나요?](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-content-filters)
 #### [게임에서 특정 개발자의 광고를 차단할 수 있나요?](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-content-filters)
