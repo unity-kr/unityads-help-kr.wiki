@@ -6,7 +6,7 @@
 
 다음을 시도하여 문제를 해결해 보시기 바랍니다.
 
--	[통합 참고 문서](https://unityads.unity3d.com/help/monetization/getting-started)에서 적절한 플랫폼을 참조하여 게임이 Unity Ads를 초기화하는지 확인합니다.
+-	[통합 참고 문서](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-Getting-Started)에서 적절한 플랫폼을 참조하여 게임이 Unity Ads를 초기화하는지 확인합니다.
 -	정확한 게임 ID를 사용하고 있는지 확인합니다. 참고로 이는 플랫폼의 영향을 받으므로, Android 빌드에서 iOS ID를 사용하거나 iOS 빌드에서 Android ID를 사용하지 않았는지 다시 확인합니다.
 -	광고를 표시하기 전에 Unity Ads가 준비되었는지 확인합니다. 광고는 일반적으로 수초가 지난 후 캐시에 들어갈 수 있습니다. 그때까지 IsReady()는 false를 반환합니다.
 -	기기가 인터넷에 연결되었는지 확인합니다.
