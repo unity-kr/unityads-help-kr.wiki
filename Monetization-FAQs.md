@@ -5,10 +5,10 @@
 #### [어째서 한 번에 2~3개의 광고만 보이나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-statistics#채우기-비율)
 #### [현재 Unity Ads를 사용하는 게임은 무엇인가요?](https://github.com/unity-kr/unityads-help-kr/wiki/Best-practices-guide#사례-연구-및-참고-자료)
 #### [광고 플레이스먼트를 사용해서 다른 게임을 홍보할 수 있나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Cross-Promotions)
-#### [게임에서 특정 유형의 광고를 차단할 수 있나요?](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-content-filters)
-#### [게임에서 특정 개발자의 광고를 차단할 수 있나요?](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-content-filters)
-#### [하루에 이용 가능한 광고 수를 제한할 수 있나요?](https://unityads.unity3d.com/help/resources/statistics#fill-rate)
-#### [Unity Ads를 중재를 통해 구현할 수 있나요?](https://unityads.unity3d.com/help/monetization/getting-started)
+#### [게임에서 특정 유형의 광고를 차단할 수 있나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Dashboard-guide#광고-콘텐츠-필터)
+#### [게임에서 특정 개발자의 광고를 차단할 수 있나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Dashboard-guide#광고-콘텐츠-필터)
+#### [하루에 이용 가능한 광고 수를 제한할 수 있나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-statistics#채우기-비율)
+#### [Unity Ads를 중재를 통해 구현할 수 있나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-Getting-Started)
 
 ## 통계 FAQ
 #### [수익화 통계 보고서의 필드는 무엇을 의미하나요?](https://unityads.unity3d.com/help/resources/statistics#understanding-unity-ads-metrics)
