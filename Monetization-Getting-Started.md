@@ -21,7 +21,7 @@ Unity Ads가 처음이신가요? 구현에 앞서 아래의 기초적인 내용�
 2. 기본 광고 통합 확장하기: 
     - 광고를 시청한 플레이어 보상하기: [Unity(C#)](https://unityads.unity3d.com/help/unity/integration-guide-unity#implementing-rewarded-ads) | [iOS(Objective-C)](https://unityads.unity3d.com/help/ios/integration-guide-ios#implementing-rewarded-ads) | [Android(Java)](https://unityads.unity3d.com/help/android/integration-guide-android#implementing-rewarded-ads)
     - 배너 광고 통합하기: [Unity(C#)](https://unityads.unity3d.com/help/unity/integration-guide-unity#implementing-banner-ads) | [iOS(Objective-C)](https://unityads.unity3d.com/help/ios/integration-guide-ios#implementing-banner-ads) | [Android(Java)](https://unityads.unity3d.com/help/android/integration-guide-android#implementing-banner-ads)
-    - [증강 현실](https://unityads.unity3d.com/help/beta/ar-ads)(AR) 광고 통합하기
+    - [증강 현실](https://github.com/unity-kr/unityads-help-kr/wiki/AR-ads-integration)(AR) 광고 통합하기
 
 3. 게임에 인앱 구매를 사용하는 경우 [IAP Promo](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromo.html) 통합하기:
     - Unity IAP 사용 시: [Unity(C#)](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoIntegration.html)
