@@ -11,9 +11,9 @@
 #### [Unity Ads를 중재를 통해 구현할 수 있나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-Getting-Started)
 
 ## 통계 FAQ
-#### [수익화 통계 보고서의 필드는 무엇을 의미하나요?](https://unityads.unity3d.com/help/resources/statistics#understanding-unity-ads-metrics)
-#### [자동으로 통계 보고서를 생성할 수 있나요?](https://unityads.unity3d.com/help/resources/statistics#configuring-an-automated-report)
-#### [수익화 통계는 얼마나 자주 업데이트되나요?](https://unityads.unity3d.com/help/resources/statistics#understanding-unity-ads-metrics)
+#### [수익화 통계 보고서의 필드는 무엇을 의미하나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-statistics#Unity-Ads-메트릭스-이해하기)
+#### [자동으로 통계 보고서를 생성할 수 있나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-statistics#자동-보고서-구성)
+#### [수익화 통계는 얼마나 자주 업데이트되나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-statistics#Unity-Ads-메트릭스-이해하기)
 
 ## 수익 FAQ
 #### [노출이 100회가 되었는데 어째서 아무런 수익이 보이지 않나요?](https://unityads.unity3d.com/help/resources/revenue-and-payment#analyzing-revenue)
