@@ -17,7 +17,7 @@
 
 개발 중에는 항상 테스트 광고를 이용할 수 있도록 테스트 모드를 활성화할 것을 권장합니다.
 
-자세한 내용은 [**베스트 프랙티스**](https://unityads.unity3d.com/help/monetization/best-practices) 참고 문서를 참조하세요.
+자세한 내용은 [**베스트 프랙티스**](https://github.com/unity-kr/unityads-help-kr/wiki/Best-practices-guide) 참고 문서를 참조하세요.
 
 ***
 ## IAP Promo FAQ
