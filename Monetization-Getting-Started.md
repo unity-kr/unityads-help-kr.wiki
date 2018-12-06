@@ -12,7 +12,7 @@ Unity Ads가 처음이신가요? 구현에 앞서 아래의 기초적인 내용�
 1. Developer Dashboard에서 Unity Developer(UDN) 계정을 [등록](https://id.unity.com/)합니다.
 2. 수익화 콘텐츠를 받을 수 있도록 [플레이스먼트를 구성](https://github.com/unity-kr/unityads-help-kr/wiki/Placements)합니다. 
 3. 최신 Unity Ads SDK를 다운로드하고 임포트합니다. [Unity(C#)](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123) | [iOS(Objective-C)](https://github.com/Unity-Technologies/unity-ads-ios) | [Android(Java)](https://github.com/Unity-Technologies/unity-ads-android/releases)
-4. 본격적으로 시작하기 전에 [베스트 프랙티스 가이드](https://unityads.unity3d.com/help/resources/best-practices)를 검토하시면 구현 전략을 보다 수월하게 이해하실 수 있습니다.
+4. 본격적으로 시작하기 전에 [베스트 프랙티스 가이드](https://github.com/unity-kr/unityads-help-kr/wiki/Best-practices-guide)를 검토하시면 구현 전략을 보다 수월하게 이해하실 수 있습니다.
 
 ## 구현
 통합 작업은 개발 플랫폼에 따라 다를 수 있습니다.
