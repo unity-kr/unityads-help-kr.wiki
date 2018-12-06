@@ -32,6 +32,6 @@
 #### [로비로 돌아가기 등 자주 호출되는 플레이스먼트의 빈도 상한을 어떻게 설정할 수 있나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-FAQ-Answer#로비로-돌아가기-등-자주-호출되는-플레이스먼트의-빈도-상한을-어떻게-설정할-수-있나요)
 #### [시간 제한 상품을 어떻게 설정하나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-FAQ-Answer#시간-제한-상품을-어떻게-설정하나요)
 #### [크리에이티브는 기기별로 어떻게 업로드되고 언어는 어떻게 핸들링되나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-FAQ-Answer#크리에이티브는-기기별로-어떻게-업로드되고-언어는-어떻게-핸들링되나요)
-#### [Unity 2017.3에서 IAP 제품 카탈로그를 JSON으로 익스포트하려 하는데 왜 오류가 발생하나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-FAQ-Answer#Unity-2017.3에서-IAP-제품-카탈로그를-JSON으로-익스포트하려-하는데-왜-오류가-발생하나요)
+#### [Unity 2017.3에서 IAP 제품 카탈로그를 JSON으로 익스포트하려 하는데 왜 오류가 발생하나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-FAQ-Answer#Unity-2017)
 #### [업로드한 크리에이티브가 기기에서 똑같이 보이지 않습니다. 왜 그런가요?](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-FAQ-Answer#업로드한-크리에이티브가-기기에서-똑같이-보이지-않습니다.-왜-그런가요)
 #### [플레이스먼트에서 프로모션을 표시하지 않습니다. 어떻게 된 것인가요?](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-FAQ-Answer#플레이스먼트에서-프로모션을-표시하지-않습니다.-어떻게-된-것인가요)
