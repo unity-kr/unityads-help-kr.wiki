@@ -26,7 +26,7 @@ Unity Ads가 처음이신가요? 구현에 앞서 아래의 기초적인 내용�
 3. 게임에 인앱 구매를 사용하는 경우 [IAP Promo](https://github.com/unity-kr/unityads-help-kr/wiki/IAP-Promo) 통합하기:
     - Unity IAP 사용 시: [Unity(C#)](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoIntegration.html)
     - 커스텀 IAP 구현 사용 시: [Unity(C#)](https://unityads.unity3d.com/help/unity/purchasing-integration-unity) | [iOS(Objective-C)](https://unityads.unity3d.com/help/ios/purchasing-integration-ios) | [Android(Java)](https://unityads.unity3d.com/help/android/purchasing-integration-android)
-    - (선택 사항) [네이티브 Promo](https://unityads.unity3d.com/help/beta/native-promo) 에셋을 이용해 Promo 커스터마이징하기.
+    - (선택 사항) [네이티브 Promo](https://github.com/unity-kr/unityads-help-kr/wiki/Native-Promo) 에셋을 이용해 Promo 커스터마이징하기.
 
 4. 광고와 Promo 플레이스먼트를 [개인화 플레이스먼트](https://unityads.unity3d.com/help/monetization/placements#personalized-placements)로 전환하여 Unity의 수익 최적화 기능 활용하기
 
