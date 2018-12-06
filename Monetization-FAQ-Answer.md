@@ -1,0 +1,1 @@
+# Monetization FAQ Answer
