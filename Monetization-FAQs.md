@@ -16,16 +16,16 @@
 #### [수익화 통계는 얼마나 자주 업데이트되나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-statistics#Unity-Ads-메트릭스-이해하기)
 
 ## 수익 FAQ
-#### [노출이 100회가 되었는데 어째서 아무런 수익이 보이지 않나요?](https://unityads.unity3d.com/help/resources/revenue-and-payment#analyzing-revenue)
-#### [수익을 얻는 기준이 시청 완료인가요? 아니면 설치인가요?](https://unityads.unity3d.com/help/resources/best-practices#understanding-how-ads-generate-revenue)
-#### [게임으로 얼마나 많은 수익을 얻을 수 있을까요?](https://unityads.unity3d.com/help/resources/revenue-and-payment#monetization-factors)
+#### [노출이 100회가 되었는데 어째서 아무런 수익이 보이지 않나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Revenue-and-payment#수익-분석)
+#### [수익을 얻는 기준이 시청 완료인가요? 아니면 설치인가요?](https://github.com/unity-kr/unityads-help-kr/wiki/Best-practices-guide#광고-수익-창출-원리-이해하기)
+#### [게임으로 얼마나 많은 수익을 얻을 수 있을까요?](https://github.com/unity-kr/unityads-help-kr/wiki/Revenue-and-payment#수익화-요소)
 
 ## 지급 FAQ
-#### [지급 프로세스가 어떻게 되나요?](https://unityads.unity3d.com/help/resources/revenue-and-payment#payment)
-#### [개인 자격일 때 지급액에 대해서 세금을 내야 하나요?](https://unityads.unity3d.com/help/resources/revenue-and-payment#requesting-payment-as-an-individual)
-#### [VAT 번호 등 납세 번호를 제공해야 하나요?](https://unityads.unity3d.com/help/resources/revenue-and-payment#tax-information)
-#### [지급되는 시점을 알 수 있나요?](https://unityads.unity3d.com/help/resources/revenue-and-payment#minimum-payout-amount-and-fulfillment)
-#### [소득 잔액에서 인보이스 금액이 공제되었지만 아직도 금액 지급이 되지 않았습니다. 이유가 무엇인가요?](https://unityads.unity3d.com/help/resources/revenue-and-payment#minimum-payout-amount-and-fulfillment)
+#### [지급 프로세스가 어떻게 되나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Revenue-and-payment#지급)
+#### [개인 자격일 때 지급액에 대해서 세금을 내야 하나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Revenue-and-payment#개인-자격으로-지급-요청)
+#### [VAT 번호 등 납세 번호를 제공해야 하나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Revenue-and-payment#세금-정보)
+#### [지급되는 시점을 알 수 있나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Revenue-and-payment#최소-결제-금액-및-처리)
+#### [소득 잔액에서 인보이스 금액이 공제되었지만 아직도 금액 지급이 되지 않았습니다. 이유가 무엇인가요?](https://github.com/unity-kr/unityads-help-kr/wiki/Revenue-and-payment#최소-결제-금액-및-처리)
 
 ## IAP Promo FAQ
 #### [대시보드에서 플레이스먼트를 삭제할 수 있나요?](https://support.unity3d.com/hc/en-us/articles/360000326546-Can-I-delete-Placements-in-the-dashboard-)
