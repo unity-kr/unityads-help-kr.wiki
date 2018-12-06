@@ -39,7 +39,7 @@ Unity는 구현 외에도 여러분의 전략을 세부적으로 조정할 수 �
 - 대상에 맞게 [광고를 필터링하는 방법](https://github.com/unity-kr/unityads-help-kr/wiki/Dashboard-guide#광고-콘텐츠-필터)에 대해 알아보세요.
 - 수익을 놓치지 마세요. 게임이 출시된 후, 잊지 말고 [스토어 세부 사항을 추가](https://github.com/unity-kr/unityads-help-kr/wiki/Dashboard-guide#플랫폼)하세요.
 - Unity의 머신러닝 모델이 여러분의 게임 경제에 맞게 수익화를 최적화할 수 있도록 스탠다드 이벤트(Standard Event)를 구현해 주세요. [Unity(C#)](https://docs.unity3d.com/2018.1/Documentation/Manual/UnityAnalyticsStandardEvents.html) | [iOS(Objective-C)](https://unityads.unity3d.com/help/ios/purchasing-integration-ios#unityanalytics) | [Android(Java)](https://unityads.unity3d.com/help/android/purchasing-integration-android#unityanalytics)
-- [자동 결제](https://unityads.unity3d.com/help/resources/revenue-and-payment#automated-payouts) 서비스에 가입하세요.
+- [자동 결제](https://github.com/unity-kr/unityads-help-kr/wiki/Revenue-and-payment#자동-결제) 서비스에 가입하세요.
 
 ## 지원
 질문이 있으신가요? 유니티가 도와 드리겠습니다! 다음의 리소스를 통해 여러분의 문제를 해결할 수 있도록 도움을 받아 보세요.
