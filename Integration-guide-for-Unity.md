@@ -42,7 +42,7 @@ SDK를 초기화하려면, 해당 플랫폼의 프로젝트에 있는 게임 ID�
 
 ![](https://github.com/Applifier/unity-ads/wiki/unity/GameID.png)
  
-게임 스크립트 헤더에 [`UnityEngine.Monetization`](https://unityads.unity3d.com/help/unity/integration-guide-unity#monetization) 네임스페이스를 포함시키십시오. [`Initialize`](https://unityads.unity3d.com/help/unity/integration-guide-unity#initialize) 함수를 사용하여 게임 런타임 수명주기 초반에, 가능하다면 실행 시 SDK를 초기화하십시오. 예:
+게임 스크립트 헤더에 [`UnityEngine.Monetization`](https://unityads.unity3d.com/help/unity/integration-guide-unity#monetization) 네임스페이스를 포함시키십시오. [`Initialize`](https://unityads.unity3d.com/help/unity/integration-guide-unity#initialize) 함수를 사용하여 게임 런타임 수명주기 초반에, 가능하다면 앱의 처음 시작시 SDK를 초기화하십시오. 예:
 ```java
 using UnityEngine.Monetization;
 
@@ -96,7 +96,7 @@ public class UnityAdsPlacement : MonoBehaviour {
 보상형 광고는 반드시 [보상형 플레이스먼트](https://unityads.unity3d.com/help/monetization/placements#placement-types)를 통해서 표시해야 합니다. Unity Ads가 활성화된 모든 프로젝트는 ‘`rewardedVideo`’ 플레이스먼트를 기본값으로 갖습니다. 이것을 자유롭게 구현에 이용할 수 있으며, 아니면 [직접 생성](https://unityads.unity3d.com/help/monetization/placements#creating-new-placements)할 수도 있습니다. 단, 플레이스먼트를 반드시 보상형으로 구성해야 합니다.
 
 #### 스크립트에 콜백 메서드 추가
-`Show` 함수는 SDK가 [`ShowResult`](https://unityads.unity3d.com/help/unity/integration-guide-unity#showadcallbacks) 열거형을 반환하는 데 사용하는 콜백을 받습니다. 이 결과는 플레이어가 광고를 끝까지 시청했는지 아니면 건너뛰었는지를 나타냅니다. 이 정보를 이용하여 각 시나리오별로 핸들링 방법에 관해 커스텀 함수를 작성하십시오. 예: 
+`Show` 함수는 SDK가 [`ShowResult`](https://unityads.unity3d.com/help/unity/integration-guide-unity#showadcallbacks) enum을 반환하는 데 사용하는 콜백을 받습니다. 이 결과는 플레이어가 광고를 끝까지 시청했는지 아니면 건너뛰었는지를 나타냅니다. 이 정보를 이용하여 각 시나리오별로 핸들링 방법에 관해 커스텀 함수를 작성하십시오. 예: 
 ```java
 using UnityEngine.Monetization;
 
@@ -133,7 +133,7 @@ public class RewardedAdsPlacement : MonoBehaviour {
 일반적으로 보상형 광고는 플레이어가 광고 보기를 선택하도록 유도하는 버튼을 이용합니다. 다음은 버튼을 눌렀을 때 콘텐츠가 이용 가능한 경우 광고를 표시하는 보상형 광고 버튼의 생성 방법을 설명합니다.
 
 1.	Unity 에디터에서 **Game Object**(게임 오브젝트) > **UI** > **Button**(버튼)을 선택하여 씬에 버튼을 추가합니다.
-2.	인스펙터에서 버튼을 선택하고 **Add Component**(구성요소 추가) > **New Script**(새 스크립트)를 클릭하여 스크립트 컴포넌트를 버튼에 추가합니다. 클래스 이름과 일치하도록 스크립트 이름을 _UnityAdsButton_ 으로 지정합니다.
+2.	버튼을 선택하고 인스펙터에서 **Add Component**(구성요소 추가) > **New Script**(새 스크립트)를 클릭하여 스크립트 컴포넌트를 버튼에 추가합니다. 클래스 이름과 일치하도록 스크립트 이름을 _UnityAdsButton_ 으로 지정합니다.
 3.	스크립트를 열고 다음 예제 코드를 추가합니다. 
 ```java
 using UnityEngine;
@@ -236,11 +236,11 @@ public class BannerAds : MonoBehaviour {
 1.	먼저 [Developer Dashboard](https://operate.dashboard.unity3d.com/)의 **Operate** 탭에서 프로젝트를 선택합니다.
 2.	왼쪽 내비게이션에서 **Monetization** > **Platforms**를 선택합니다.
 3.	원하는 플랫폼을 지정하고 **SETTINGS**(설정) 탭을 선택합니다.
-4.	아래로 스크롤하여 **TEST MODE**(테스트 모드) 섹션에서 오버라이드 클라이언트 테스트 모드로 토글한 다음 **Force test mode ON**(테스트 모드 강제 켜기) 라디오 버튼을 선택합니다.
+4.	아래로 스크롤하여 **TEST MODE**(테스트 모드) 섹션에서 오버라이드 클라이언트 테스트 모드로 선택한 다음 **Force test mode ON**(테스트 모드 강제 켜기) 라디오 버튼을 선택합니다.
 
 Unity 에디터에서 플레이 버튼을 클릭하여 프로젝트를 실행하고 광고 구현을 테스트합니다.
 
-**참고**: 광고가 잘 통합되었는지 테스트하기 전에 테스트 모드를 활성화해야만 허위 플래깅을 방지할 수 있습니다.
+**참고**: 광고가 잘 통합되었는지 테스트하기 전에 테스트 모드를 활성화해야만 fraud(부정행위)로 적발되는것을 방지할 수 있습니다.
 
 ## 수익 최적화
 축하합니다. 이제 Unity Ads를 구현하셨습니다! 유니티의 목표는 사용자가 간편한 방법으로 수익을 최대화하는 것입니다. 이 점을 염두에 두고 다음 단계들을 살펴보십시오.
@@ -261,7 +261,7 @@ Unity 에디터에서 플레이 버튼을 클릭하여 프로젝트를 실행하
 public static void Initialize (string gameID, bool testMode)
 ```
  
-`gameId` 파라미터는 [Developer Dashboard에서 확인할 수 있는](https://unityads.unity3d.com/help/unity/integration-guide-unity#initializing-the-sdk) 프로젝트의 게임 ID입니다. `testMode` 파라미터는 게임이 테스트 모드 상태인지를 나타냅니다. `testMode`가 `true`이면, 테스트 광고만 볼 수 있습니다. `testMode`가 `false`이면, 라이브 광고를 볼 수 있습니다. 게임 출시 전까지는 테스트 모드를 사용하여 허위 플래깅을 방지하는 것이 좋습니다.
+`gameId` 파라미터는 [Developer Dashboard에서 확인할 수 있는](https://unityads.unity3d.com/help/unity/integration-guide-unity#initializing-the-sdk) 프로젝트의 게임 ID입니다. `testMode` 파라미터는 게임이 테스트 모드 상태인지를 나타냅니다. `testMode`가 `true`이면, 테스트 광고만 볼 수 있습니다. `testMode`가 `false`이면, 라이브 광고를 볼 수 있습니다. 게임 출시 전까지는 테스트 모드를 사용하여 fraud(부정행위)로 적발되는것을 방지하는 것이 좋습니다.
 
 #### `IsReady`
 해당 플레이스먼트에 `PlacementContent`가 준비되었는지 확인합니다. 
@@ -328,13 +328,13 @@ public void Show (ShowAdFinishCallback finishCallback)
 보상형 `PlacementContent`에 대해, 리스너를 사용하여 콘텐츠가 완료되었고 원하는 동작을 핸들링했는지 확인합니다.
 
 #### `ShowAdCallbacks`
-광고 실행 후 `[[ShowOptions.resultCallback]]`에 전달되는 `ShowResult` 열거형입니다.
+광고 실행 후 `[[ShowOptions.resultCallback]]`에 전달되는 `ShowResult` enum입니다.
 
 값 | 설명
 -- | ----
 `Finished` | 플레이어가 광고를 끝까지 시청한 경우를 나타냅니다.
-`Skipped` | 플레이어가 광고 시청을 완료하지 않은 경우를 나타냅니다.
-`Failed` | 광고가 표시되지 않은 경우를 나타냅니다.
+`Skipped` | 플레이어가 광고 시청을 끝까지 완료하지 않은 경우를 나타냅니다.
+`Failed` | 광고가 표시되는데 실패한 경우를 나타냅니다.
 
 ```java
 public delegate void ShowAdFinishCallback (ShowResult finishState);
