@@ -4,7 +4,7 @@
 이 페이지에서는 Unity Ads로 수익을 극대화하는 방법을 소개합니다. 각 단계를 차근 차근 수행하거나, 본인의 개발 단계에 가장 적합한 통합 단계로 바로 이동하여 진행하셔도 좋습니다.
 
 ## 요구 사항
-Unity는 항상 최신 [Ads SDK](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123)를 사용할 것을 권장합니다. 본 글에서 자주 다루게 될 API는 SDK 3.0 이상 버전에서 이용할 수 있습니다.
+Unity는 항상 최신 [Ads SDK](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123)를 사용할 것을 권장합니다. 본 글에서 자주 다루게 될 API는 오직 SDK 3.0 이상 버전에서 사용가능할 수 있습니다.
 
 ## 준비
 Unity Ads가 처음이신가요? 구현에 앞서 아래의 기초적인 내용들을 점검해 보세요.
