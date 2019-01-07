@@ -85,7 +85,7 @@ Edit 아이콘을 클릭하여 이 플레이스먼트에서 사용자가 몇 초
 다음과 같은 3단계 과정을 따라 게임에 플레이스먼트를 구현할 수 있습니다.
 
 1. 게임 수명주기 초반에, 가능하다면 실행 시점에 Unity Ads SDK를 초기화합니다. [최신 SDK](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123)(3.0+)를 사용할 것을 권장합니다. 
-2. 코드를 점검하여, 지정된 플레이스먼트에서 플레이스먼트 콘텐츠를 표시할 준비가 되었는지 확인합니다.
+2. 코드에서 지정된 플레이스먼트에서 플레이스먼트 콘텐츠를 표시할 준비가 되었는지 확인합니다.
 3. 이용할 수 있는 콘텐츠를 가져와서 표시합니다.
 
 전체적인 코드 통합 지침은 개발 플랫폼별 참고 문서를 확인하세요.
@@ -95,7 +95,7 @@ Edit 아이콘을 클릭하여 이 플레이스먼트에서 사용자가 몇 초
 - [Android 개발자(Java)](https://unityads.unity3d.com/help/android/integration-guide-android)
 
 ## 개인화 플레이스먼트
-개인화 플레이스먼트는 플레이어 경험치 및 생존 값을 개별적으로 최적화하는 기능입니다. 각 플레이어는 플레이어 유지 및 수익을 최대화할 수 있는 가장 의미 있는 참여 옵션을 제안받습니다. 가치가 높은 게임 내 IAP 프로모션을 보상형 또는 비보상형 플레이스먼트에 추가하여 수익화 성과를 더욱 향상시킬 수 있습니다. Unity의 머신러닝 알고리즘은 최고 수준의 예측성을 지원하는 플레이어 LTV에 근거하여 IAP 상품이나 동영상 광고를 표시합니다.
+개인화 플레이스먼트는 플레이어 경험치 및 LTV(Lifetime value)을 개별적으로 최적화하는 기능입니다. 각 플레이어는 플레이어 리텐션 및 수익을 최대화할 수 있는 가장 의미 있는 참여 옵션을 제안받습니다. 가치가 높은 게임 내 IAP 프로모션을 보상형 또는 비보상형 플레이스먼트에 추가하여 수익화 성과를 더욱 향상시킬 수 있습니다. Unity의 머신러닝 알고리즘은 최고 수준의 예측성을 지원하는 플레이어 LTV에 근거하여 IAP 상품이나 동영상 광고를 표시합니다.
 
 보상형 개인화 플레이스먼트를 설명하는 [예제 동영상을 시청](https://www.youtube.com/watch?v=6FfwECid9Yg)해 보세요.
 
@@ -126,17 +126,17 @@ Unity IAP Promo를 설정하려면 최신 IAP SDK([버전 1.17+](https://assetst
 ### Promotion 구성
 마지막으로, [Developer Dashboard](https://operate.dashboard.unity3d.com/)의 **Operate** 탭에서 [프로모션을 구성](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoPromotions.html)하고 사용하고자 하는 플레이스먼트에 연결하십시오. 
 
-**권장 사항**: 구현 전략에 도움이 될 수 있는 [IAP Promo 베스트 프랙티스](https://docs.google.com/document/d/1Wj6bh0iHuQFLXmwajkPeHQ1XX3seFVhny2bE0wVHM_k/edit#heading=h.8pw4p2u82bzg) 가이드를 검토하십시오.
+**권장 사항**: 전략적으로 구현하는데 도움이 될 수 있는 [IAP Promo 베스트 프랙티스](https://docs.google.com/document/d/1Wj6bh0iHuQFLXmwajkPeHQ1XX3seFVhny2bE0wVHM_k/edit#heading=h.8pw4p2u82bzg) 가이드를 검토하십시오.
 
 ## 개인화 플레이스먼트 구현
 ###기존 동영상 플레이스먼트 전환
-이미 라이브 플레이스먼트가 있다면 간단히 IAP Promo 상품을 보상형 또는 비보상형 동영상 플레이스먼트에 추가할 수 있습니다. 구체적으로는, 원하는 플레이스먼트의 설정 메뉴로 이동한 다음 **Ad types**을 선택하고 **IAP**를 선택 표시하십시오. 이때 반드시 Promo 캠페인을 유효한 플레이스먼트에 연결해야 합니다.
+이미 라이브 플레이스먼트가 있다면 간단히 IAP Promo 상품을 보상형 또는 비보상형 동영상 플레이스먼트에 추가할 수 있습니다. 이렇게 하기 위해서는, 원하는 플레이스먼트의 설정 메뉴로 이동한 다음 **Ad types**을 선택하고 **IAP**를 선택 하십시오. 이때 반드시 Promo 캠페인을 유효한 플레이스먼트에 연결해야 합니다.
 
 ### 새로운 개인화 플레이스먼트 생성
 새 개인화 플레이스먼트는 플레이스먼트 설정 메뉴에서 여러 개의 **Ad types**를 선택하는 방법으로 간단히 생성할 수 있습니다. 참고로 **Video** 및 **IAP**는 최소 필수 유형입니다. 게임 코드에서 새 플레이스먼트의 플레이스먼트 ID를 삽입하는 것을 잊지 마세요.
 
 ### 테스트
-프로모션이 예상한 대로 나타나는지 [검증](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoIntegration.html#testing-your-integration)하십시오. 씬에서 [버튼](https://docs.unity3d.com/Manual/script-Button.html)을 이용하여 플레이스먼트를 작동시키는 방법으로 대시보드에서 상품 ID를 하나씩 테스트할 수 있습니다.
+프로모션이 예상한 대로 나타나는지 [검증](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoIntegration.html#testing-your-integration)하십시오. 씬에서 [버튼](https://docs.unity3d.com/Manual/script-Button.html)을 이용하여 플레이스먼트를 작동시키는 방법으로 대시보드에서 Product ID를 하나씩 테스트할 수 있습니다.
 
 ### 유니티 문의를 통한 개인화 플레이스먼트 활성화
 Promo 플레이스먼트가 정상적으로 작동하는지 검증을 완료했다면 **Game ID**, 그리고 개인화할 Promo **Placement ID** 및 **Placement Name**이 있는 경우 이 정보도 함께 [유니티 지원 팀](mailto:personalizedplacements@unity3d.com)에 제공해 주세요. 유니티 지원 팀에서 개인화 플레이스먼트를 활성화하고 확인 내용을 보내 드립니다.
