@@ -75,7 +75,7 @@ func unityAdsDidError(_ error: UnityAdsError, withMessage message: String) { }
 func unityAdsDidFinish(_ placementId: String, with state: UnityAdsFinishState) { }
 ```
 
-이 지점에서 프로젝트를 컴파일해야 합니다.
+이 지점에서 프로젝트가 정상적으로 컴파일되어야 합니다.
 
 #### Unity Ads 초기화 및 동영상 표시
 `UnityAds.initialize()`로 SDK를 초기화하십시오.
@@ -146,7 +146,7 @@ Viewcontroller 구현부(.m)에서, 다음의 _@required_ 메서드를 추가하
 }
 ```
 
-:white_check_mark: 이 지점에서 프로젝트를 컴파일해야 합니다.
+:white_check_mark: 이 지점에서 프로젝트가 정상적으로 컴파일되어야 합니다.
 
 #### Unity Ads 초기화 및 동영상 표시
 `UnityAds.initialize()`로 SDK를 초기화하십시오.
