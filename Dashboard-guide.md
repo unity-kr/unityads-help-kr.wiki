@@ -31,7 +31,7 @@
 보고서 구성에 대한 자세한 내용은 [**수익화 통계**](https://unityads.unity3d.com/help/resources/statistics) 참고 문서를 참조하세요.
 
 ### 테스트 기기
-왼쪽 내비게이션에서 **Ads Data Export**(광고 데이터 익스포트) > **Test Devices**(테스트 기기)를 선택하면 기기를 수익화하지 않고도 iOS 또는 Android 기기를 등록하고 Unity Ads 또는 IAP 통합할 수 있습니다. 이는 게임 퍼블리시하기 전 통합 테스트에서 허위 플래깅을 피할 수 있는 중요한 방법입니다.
+왼쪽 내비게이션에서 **Ads Data Export**(광고 데이터 익스포트) > **Test Devices**(테스트 기기)를 선택하여 iOS 또는 Android 기기를 등록하면 수익금이 발생하지 않으면서 Unity Ads 또는 IAP 통합테스트를 할 수 있습니다. 이는 게임 퍼블리시하기 전 통합 테스트에서 부정적발(fraud)을 피할 수 있는 중요한 방법입니다.
 
 ![](https://github.com/Applifier/unity-ads/wiki/resources/RegisterDevice.png)
  
@@ -124,7 +124,7 @@ Unity Ads는 특정 콘텐츠에 맞게 인구 통계적 특성을 표적화하�
 -	[OTHER CATEGORIES] 복권 및 도박
 -	[EXCLUDE CONTENT] 13+ 등급 광고 표시 안 함
 
-**참고**: 광고 콘텐츠를 필터링하는 것은 종종 이로울 수 있지만 광고 대상 인원이 줄어들기 때문에 수익에 부정적인 영향이 따를 수 있습니다. [**베스트 프랙티스 가이드**](https://unityads.unity3d.com/help/resources/best-practices)에서 이러한 손익계산에 대한 자세한 내용을 확인할 수 있습니다.
+**참고**: 광고 콘텐츠를 필터링하는 것은 종종 이로울 수 있지만 광고를 불러오는 풀이 줄어들기 때문에 수익에 부정적인 영향이 따를 수 있습니다. [**베스트 프랙티스 가이드**](https://unityads.unity3d.com/help/resources/best-practices)에서 이러한 손익계산에 대한 자세한 내용을 확인할 수 있습니다.
 
 광고 필터링에 대한 추가 질문이나 특별한 요청은 [Unity Ads 지원에 문의](mailto:unityads-support@unity3d.com)해 주시기 바랍니다.
 
@@ -135,7 +135,7 @@ Unity Ads는 특정 콘텐츠에 맞게 인구 통계적 특성을 표적화하�
  
 1.	**PLATFORM OVERVIEW**(플랫폼 개요)는 **Game ID**(게임 ID), **Store Game ID**(스토어 게임 ID) 및 **Store game name**(스토어 게임 이름) 등 핵심적인 정보를 보여줍니다. 참고로 이러한 설정은 읽기 전용이며 이 메뉴에서 변경이 불가능합니다.
 2.	**VIDEO ORIENTATION**(동영상 방향)은 게임에서 표시할 동영상 화면의 방향을 원하는 방향으로 변경할 수 있도록 설정해 줍니다. **use video orientation according to the orientation of the device**(기기 방향에 따라 동영상 방향 적용)로 토글하지 않으면 광고 기본값인 랜드스케이프 모드가 적용됩니다.
-3.	**TEST MODE**(테스트 모드)는 라이브 광고를 사용하지 않고 통합을 테스트할 수 있도록 지원합니다. 이 설정을 사용하면 기기의 프로그램 설정을 오버라이드할 수 있습니다. 사용 방법은 먼저 **override client test mode**(클라이언트 테스트 모드 오버라이드)로 토글한 다음, **Force test mode (i.e. use test ads) for all devices**(테스트 광고 등을 사용하여 모든 기기에서 테스트 모드 강제)에 확인 표시하면 됩니다. 통합을 테스트하기 전에 테스트 모드를 활성화해야만 허위 플래깅을 방지할 수 있습니다.
+3.	**TEST MODE**(테스트 모드)는 라이브 광고를 사용하지 않고 통합을 테스트할 수 있도록 지원합니다. 이 설정을 사용하면 기기의 프로그램 설정을 오버라이드할 수 있습니다. 사용 방법은 먼저 **override client test mode**(클라이언트 테스트 모드 오버라이드)로 토글한 다음, **Force test mode (i.e. use test ads) for all devices**(테스트 광고 등을 사용하여 모든 기기에서 테스트 모드 강제)에 확인 표시하면 됩니다. 통합을 테스트하기 전에 테스트 모드를 활성화해야만 부정행위 적발(fraud)을 방지할 수 있습니다.
 4.	**ADS DELIVERY STATUS**(광고 전달 상태)를 이용하면 애플리케이션에 광고 제공을 일시적으로 중단할 수 있습니다.
 
 #### 스토어 세부 사항 추가
@@ -224,7 +224,7 @@ Unity 에디터에서 생성된 프로젝트는 Operate 서비스를 활성화�
 **TURN ON OPERATE**(Operate 켜기)를 클릭한 다음 앱 스토어 ID와 COPPA 규제 등급을 적절히 설정하여 서비스를 활성화하십시오. 
 
 ## 프로젝트 편집
-프로젝트 이름을 편집하거나 [다른 조직으로 전송](https://support.unity3d.com/hc/en-us/articles/213524303-How-do-I-transfer-my-Project-to-a-different-Unity-Organization-)하려면 [Developer Dashboard](https://developer.cloud.unity3d.com/)에서 **Develop**(개발) 탭으로 이동한 다음 왼쪽 내비게이션에서 **Settings**(설정) > **General**(일반)을 선택하십시오.
+프로젝트 이름을 편집하거나 [다른 조직으로 이동](https://support.unity3d.com/hc/en-us/articles/213524303-How-do-I-transfer-my-Project-to-a-different-Unity-Organization-)하려면 [Developer Dashboard](https://developer.cloud.unity3d.com/)에서 **Develop**(개발) 탭으로 이동한 다음 왼쪽 내비게이션에서 **Settings**(설정) > **General**(일반)을 선택하십시오.
 
 ## 프로젝트 아카이브
 이 [도움말 문서](https://support.unity3d.com/hc/en-us/articles/115000075126-How-do-I-archive-a-Project-)에서 대시보드의 지저분한 기존 프로젝트들을 아카이브하고 아카이브된 프로젝트의 상태를 조회하거나 변경하는 방법을 자세히 확인할 수 있습니다.
