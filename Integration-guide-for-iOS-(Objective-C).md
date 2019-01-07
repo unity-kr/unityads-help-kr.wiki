@@ -264,7 +264,7 @@ PlacementContent는 플레이스먼트가 표시할 수 있는 수익화 콘텐�
 
 프로젝트를 실행하고 광고가 잘 구현되었는지 테스트합니다.
 
-**참고**: 광고가 잘 통합되었는지 테스트하기 전에 테스트 모드를 활성화해야만 허위 플래깅을 방지할 수 있습니다.
+**참고**: 광고가 잘 통합되었는지 테스트하기 전에 테스트 모드를 활성화해야만 부정행위로 적발되는 것을 방지할 수 있습니다.
 
 ## 수익 최적화
 축하합니다. 이제 Unity Ads를 구현하셨습니다! 유니티의 목표는 사용자가 간편한 방법으로 수익을 최대화하는 것입니다. 이 점을 염두에 두고 다음 단계들을 살펴보십시오.
@@ -288,7 +288,7 @@ PlacementContent는 플레이스먼트가 표시할 수 있는 수익화 콘텐�
     testMode: (BOOL) testMode;
 ```
  
-그리고 `gameID` 파라미터는 [Developer Dashboard에서 확인할 수 있는](https://unityads.unity3d.com/help/ios/integration-guide-ios#initializing-the-sdk) 프로젝트의 게임 ID입니다. `delegate` 파라미터는 [`UnityAdsDelegate`](https://unityads.unity3d.com/help/ios/integration-guide-ios#unityadsdelegate) 콜백의 델리게이트입니다. `testMode` 파라미터는 게임이 테스트 모드 상태인지를 나타냅니다. `testMode`가 ‘`YES`’이면, 테스트 광고만 볼 수 있습니다. `testMode`가 ‘`NO`’이면, 라이브 광고를 볼 수 있습니다. 게임 출시 전까지는 테스트 모드를 사용하여 허위 플래깅을 방지하는 것이 좋습니다.
+그리고 `gameID` 파라미터는 [Developer Dashboard에서 확인할 수 있는](https://unityads.unity3d.com/help/ios/integration-guide-ios#initializing-the-sdk) 프로젝트의 게임 ID입니다. `delegate` 파라미터는 [`UnityAdsDelegate`](https://unityads.unity3d.com/help/ios/integration-guide-ios#unityadsdelegate) 콜백의 델리게이트입니다. `testMode` 파라미터는 게임이 테스트 모드 상태인지를 나타냅니다. `testMode`가 ‘`YES`’이면, 테스트 광고만 볼 수 있습니다. `testMode`가 ‘`NO`’이면, 라이브 광고를 볼 수 있습니다. 게임 출시 전까지는 테스트 모드를 사용하여 부정행위로 적발되는 것을 방지하는 것이 좋습니다.
 
 #### `getDebugMode` 및 `setDebugMode`
 게임이 테스트 모드 상태인지 확인하거나 설정하는 메서드입니다.
@@ -419,7 +419,7 @@ Unity Ads가 초기화되었다면 `YES`를, 그렇지 않으면 `NO`를 반환�
 ```
  
 `UnityAdsFinishState`
-종료 시 광고의 최종 상태를 제시하는 열거형입니다. 보상 사례를 핸들링하는 데 사용합니다.
+종료 시 광고의 최종 상태를 제시하는 enum입니다. 보상 사례를 핸들링하는 데 사용합니다.
 
 값 | 설명
 -- | ----
@@ -452,8 +452,8 @@ Unity Ads가 초기화되었다면 `YES`를, 그렇지 않으면 `NO`를 반환�
 
 메서드 | 설명
 ------ | ----
-`+(void) loadBanner` | [Developer Dashboard](https://operate.dashboard.unity3d.com/)에 정의된 기본값 플레이스먼트 ID와 함께 배너 광고를 로드합니다.
-`+(void) loadBanner: (NSString *) placementId` | 특정 플레이스먼트 ID와 함께 배너 광고를 로드합니다.
+`+(void) loadBanner` | [Developer Dashboard](https://operate.dashboard.unity3d.com/)에 정의된 기본값 플레이스먼트 ID로 배너 광고를 로드합니다.
+`+(void) loadBanner: (NSString *) placementId` | 특정 플레이스먼트 ID로 배너 광고를 로드합니다.
 
 예를 들면 다음과 같습니다.
 ```java
