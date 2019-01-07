@@ -21,7 +21,7 @@
 #### Android Studio 사용
 1. Android Studio에서 기존 Android 프로젝트를 열거나 새로 생성합니다.
 2. 새로운 모듈을 추가하고 _unity-ads.aar_ 파일을 임포트합니다. “unity-ads" 등 모듈의 이름을 지정합니다.
-3. 프로젝트 화면에서 모듈을 오른쪽 클릭한 다음 **Open Module Settings** > **app**을 선택하고 "unity-ads" 모듈을 종속 관계로 추가합니다.
+3. 프로젝트 화면에서 모듈을 오른쪽 클릭한 다음 **Open Module Settings** > **app**을 선택하고 "unity-ads" 모듈을 종속 관계(dependency)로 추가합니다.
 4. Java Activity 파일에 다음 임포트 구문을 추가합니다.
 ```java
 import com.unity3d.services.IUnityServicesListener;
