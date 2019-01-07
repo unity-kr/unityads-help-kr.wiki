@@ -28,7 +28,7 @@
 #### 구매 어댑터 구현
 구매 어댑터는 `Monetization` API의 후크로서 기능하여 커스텀 IAP 구현부에서 필요한 정보를 가져옵니다. 
 
-게임 스크립트에서 `UnityEngine.Monetization` 네임스페이스를 포함한 뒤에 구매 어댑터를 구현하는 클래스를 생성할 수 있습니다. 두 가지 함수인 `RetrieveProducts` 및 `OnPurchase`를 사용하여 구매 어댑터에서 사용할 게임 로직을 정의할 수 있습니다. 이들 메서드는 `IPurchasingAdapter`를 사용하는 클래스가 필요합니다. SDK가 제품 거래를 관리할 때 필요에 맞게 호출하려면 이를 구현해야 합니다.
+게임 스크립트에서 `UnityEngine.Monetization` 네임스페이스를 포함한 뒤에 구매 어댑터를 구현하는 클래스를 생성할 수 있습니다. 두 가지 함수인 `RetrieveProducts` 및 `OnPurchase`를 사용하여 구매 어댑터에서 사용할 게임 로직을 정의할 수 있습니다. 이들 메서드는 `IPurchasingAdapter`를 사용하는 클래스가 필요합니다. SDK가 제품 거래를 관리할 때 필요에 맞게 호출하려면 이를 반드시 구현해야 합니다.
 ```java
 using UnityEngine.Monetization;
 
@@ -38,7 +38,7 @@ public class IAPManager: MonoBehaviour, IPurchasingAdapter {
 ```
 
 ##### 제품 카탈로그 가져오기
-SDK는 `RetrieveProducts`를 호출하여 이용할 수 있는 제품의 목록을 가져옵니다. 함수는 IAP 제품을 [`Monetization.Product`](https://unityads.unity3d.com/help/unity/purchasing-integration-unity#product) 오브젝트로 전환해야 합니다. 각 제품마다 최소 `productID`, `localizedPriceString`, `productType`, `isoCurrencyCode` 및 `localizedTitle` 문자열이 필요합니다. 
+SDK는 `RetrieveProducts`를 호출하여 이용할 수 있는 제품의 목록을 가져옵니다. 함수는 IAP 제품을 [`Monetization.Product`](https://unityads.unity3d.com/help/unity/purchasing-integration-unity#product) 오브젝트로 반드시 전환해야 합니다. 각 제품마다 최소 `productID`, `localizedPriceString`, `productType`, `isoCurrencyCode` 및 `localizedTitle` 문자열이 필요합니다. 
 
 이 함수는 [`IRetrieveProductsListener`](https://unityads.unity3d.com/help/unity/purchasing-integration-unity#iretrieveproductslistener) 리스너를 받습니다. 리스너의 `OnProductsRetrieved` 함수를 호출하여 가져온 제품 목록을 SDK로 전송합니다. 
 
@@ -139,7 +139,7 @@ public interface IRetrieveProductsListener {
 ```
 
 #### `OnProductsRetrieved`
-함수는 IAP 제품을 [`Monetization.Product`](https://unityads.unity3d.com/help/unity/purchasing-integration-unity#product) 오브젝트로 전환해야 합니다. 각 제품마다 최소 `productID`, `localizedPriceString`, `productType`, `isoCurrencyCode` 및 `localizedTitle` 문자열이 필요합니다. 
+함수는 IAP 제품을 [`Monetization.Product`](https://unityads.unity3d.com/help/unity/purchasing-integration-unity#product) 오브젝트로 반드시 전환해야 합니다. 각 제품마다 최소 `productID`, `localizedPriceString`, `productType`, `isoCurrencyCode` 및 `localizedTitle` 문자열이 필요합니다. 
 
 `retrieveProducts` 함수를 구현한 아래 예제를 참조하시기 바랍니다.
 ```java
