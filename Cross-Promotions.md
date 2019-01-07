@@ -1,5 +1,5 @@
 # 크로스 프로모션
-크로스 프로모션은 퍼블리셔가 자사의 게임에 대한 프로모션을 광고 플레이스먼트에 다시 채울 수 있도록 지원하는 오픈 베타 중인 기능입니다. 크로스 프로모션은 일반적인 광고와 마찬가지로 작동하지만 본인의 앱으로 트래픽을 유도합니다. 이를 이용하면 몇 가지 장점이 있습니다.
+크로스 프로모션은 퍼블리셔가 자사의 게임에 대한 프로모션을 광고 플레이스먼트에 Backfill로 채울 수 있도록 지원하는 오픈 베타 중인 기능입니다. 크로스 프로모션은 일반적인 광고와 마찬가지로 작동하지만 본인의 앱으로 트래픽을 유도합니다. 이를 이용하면 몇 가지 장점이 있습니다.
 
   - 본인의 다른 앱으로 사용자를 유도할 수 있습니다.
   - 크로스 프로모션은 채우는 데 사용할 다른 광고가 없을 때만 나타나기 때문에 기회 비용의 손실이 없습니다.
@@ -18,7 +18,7 @@
 
 ![](https://github.com/Applifier/unity-ads/wiki/beta/xPromoHome.png)
  
-스코어 URL 룩업을 이용하여 프로모션을 진행할 대상 앱을 선택하십시오. 사용자가 광고를 클릭하여 앱을 설치해야 하므로 대상 프로젝트는 앱 스토어에서 퍼블리시되어야 합니다.
+스코어 URL 룩업을 이용하여 프로모션을 진행할 대상 앱을 선택하십시오. 사용자가 광고를 클릭하여 앱을 설치해야 하므로 대상 프로젝트는 앱 스토어에서 퍼블리시 되어 있어야 합니다.
  
 ![](https://github.com/Applifier/unity-ads/wiki/beta/SelectTarget.png)
 
@@ -68,7 +68,7 @@
  
 ![](https://github.com/Applifier/unity-ads/wiki/beta/AddCountries.png)
 
-국가에 대한 자세한 정보는 [**캠페인 구성**](https://unityads.unity3d.com/help/advertising/configuring-campaigns#bids) 참고 문서의 **Bids** 섹션을 참조하세요. 단, 크로스 프로모션을 다시 채우기로 제공할 때는 본인의 광고 공간에 입찰이 불필요하므로, 크로스 프로모션은 현재 입찰을 사용하지 않는다는 점을 참고하시기 바랍니다.
+국가에 대한 자세한 정보는 [**캠페인 구성**](https://unityads.unity3d.com/help/advertising/configuring-campaigns#bids) 참고 문서의 **Bids** 섹션을 참조하세요. 단, 크로스 프로모션을 Backfill로 제공할 때는 본인의 광고 공간에 입찰이 불필요하므로, 크로스 프로모션은 현재 입찰을 사용하지 않는다는 점을 참고하시기 바랍니다.
 
 #### 일정
 크로스 프로모션 캠페인에는 유효한 **Start date**(시작일)가 필요합니다. 이 필드는 현재 날짜가 기본값입니다. **End date**(종료일)는 옵션입니다. 일정 설정에 관한 자세한 내용은 [여기](https://unityads.unity3d.com/help/advertising/configuring-campaigns#scheduling)를 클릭하여 확인할 수 있습니다. 
@@ -82,9 +82,9 @@
 
 **Click** 속성은 필수입니다. 그러나 유니티는 더욱 높은 전환율을 위해 **Start**와 **Click** 속성 링크를 모두 사용할 것을 권장합니다.
 
-**참고**: 크로스 프로모션을 위해 다수의 조직을 사용하는 경우에는 캠페인 추적 설치 시 충돌이 발생하지 않도록 [광고 지원 문의](mailto:ads-support@unity3d.com)를 남겨 주시기 바랍니다. 
+**참고**: 크로스 프로모션을 위해 다수의 조직을 사용하는 경우에는 캠페인 Install 트래킹시 충돌이 발생하지 않도록 [광고 지원 문의](mailto:ads-support@unity3d.com)를 남겨 주시기 바랍니다. 
 
-추적 링크에 관한 자세한 내용은 [여기](https://unityads.unity3d.com/help/advertising/configuring-campaigns#tracking-links)를 클릭하여 확인할 수 있습니다.
+트래킹 링크에 관한 자세한 내용은 [여기](https://unityads.unity3d.com/help/advertising/configuring-campaigns#tracking-links)를 클릭하여 확인할 수 있습니다.
 
 #### 기타 설정
 그 외에 선택 사항이지만 권장되는 설정은 다음과 같습니다.
