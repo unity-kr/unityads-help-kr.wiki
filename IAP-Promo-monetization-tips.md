@@ -61,7 +61,7 @@
 더 자세히 알고 싶으신가요? 이 문서에서 언급된 통합 소개 동영상 외에도 도움이 될 만한 자료가 많습니다. 
 
 -	[IAP Promo 개요](https://docs.unity3d.com/Manual/IAPPromo)는 전체적인 기능에 관한 요약을 제시하고 첨단 머신러닝 기능을 조망합니다. 
--	[통합](https://docs.unity3d.com/Manual/IAPPromoIntegration)은 게임에서 IAP Promo를 구현하는 단계별 워크스루를 제공합니다.
+-	[통합](https://docs.unity3d.com/Manual/IAPPromoIntegration)은 게임에서 IAP Promo를 구현하는 단계별 가이드를 제공합니다.
 -	[Promo 플레이스먼트](https://docs.unity3d.com/Manual/IAPPromoPlacements)는 플레이스먼트라는 주제를 깊이 있게 살펴보며 Developer Dashboard에서 관리하는 방법을 설명합니다.
 -	[제품 카탈로그](https://docs.unity3d.com/Manual/IAPPromoProducts)는 에디터와 Developer Dashboard를 이용하여 제품 카탈로그를 생성하고 임포트하고 관리하는 방법을 안내합니다.
 -	[프로모션](https://docs.unity3d.com/Manual/IAPPromoPromotions)은 적절한 상품을 적절한 대상에게 타게팅할 수 있는 제품, 플레이스먼트 및 비즈니스 로직을 다룹니다.
