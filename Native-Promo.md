@@ -6,7 +6,7 @@ Unity IAP는 플레이스먼트를 통해서 IAP 프로모션 에셋을 표시�
 네이티브 Promo를 사용하려면, 에셋 스토어에서 [최신 SDK](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123)(3.0+)를 다운로드해야 합니다.
 
 ## IAP Promo 구성
-다음 지침을 따라 IAP [플레이스먼트](https://unityads.unity3d.com/help/monetization/placements), [제품](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoProducts.html) 및 [Promo](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoPromotions.html)를 설정하십시오. 참고로 IAP 제품을 구성할 때 제작 에셋을 업로드해서는 안 됩니다.
+다음 지침을 따라 IAP [플레이스먼트](https://unityads.unity3d.com/help/monetization/placements), [제품](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoProducts.html) 및 [Promo](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoPromotions.html)를 설정하십시오. 참고로 IAP 제품을 구성할 때 Creative 에셋을 업로드해서는 안 됩니다.
 
 ## 네이티브 Promo 어댑터 사용
 SDK는 네이티브 Promo 어댑터 인터페이스와 프로모션 에셋 상호작용을 핸들링할 수 있는 메서드를 제공합니다. 커스텀 스크립트에서 이 메서드를 사용하여 Promo 시작, 완료, 구매 플로 초기화 시점을 SDK에 알릴 수 있습니다. 
@@ -211,7 +211,7 @@ Promo가 표시될 때 이 함수를 호출합니다. 프로모션 에셋을 표
 -(void) promoDidShow: (UMONNativePromoShowType) showType;
 ```
 
-`UMONNativePromoShowType` 열거형 값을 전달하여 Promo 에셋의 미리보기 유형을 참조할 수 있습니다. `kNativePromoShowTypeFull`은 전체 프로모션 view를 나타내며 `kNativePromoShowTypePreview`는 확장하여 전체 Promo를 표시할 수 있는 최소화된 view를 나타냅니다.
+`UMONNativePromoShowType` enum 값을 전달하여 Promo 에셋의 미리보기 유형을 참조할 수 있습니다. `kNativePromoShowTypeFull`은 전체 프로모션 view를 나타내며 `kNativePromoShowTypePreview`는 확장하여 전체 Promo를 표시할 수 있는 최소화된 view를 나타냅니다.
 
 #### `promoDidClose`
 플레이어가 Promo 상품을 닫을 때 이 함수를 호출합니다. 
