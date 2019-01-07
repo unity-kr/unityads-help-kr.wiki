@@ -1,5 +1,5 @@
 # 수익화 콘텐츠 유형
-Unity의 [개인화 플레이스먼트](https://unityads.unity3d.com/help/monetization/placements#personalized-placements)는 필요한 플레이어에게 적시에 매력적인 콘텐츠를 배합하고 제공하여 수익을 최적화하는 기능입니다. 다양한 콘텐츠 유형을 알아보고 수익화 전략에 활용할 수 있는 방법을 확인해 보세요. 
+Unity의 [개인화 플레이스먼트](https://unityads.unity3d.com/help/monetization/placements#personalized-placements)는 플레이어에게 알맞게 적시에 매력적인 콘텐츠를 섞어서 제공하여 수익을 최적화하는 기능입니다. 다양한 콘텐츠 유형을 알아보고 수익화 전략에 활용할 수 있는 방법을 확인해 보세요. 
 
 ## 증강 현실(AR) 광고
 AR은 실제 세계에 디지털 콘텐츠를 직접적으로 통합하여, 상호작용할 수 있는 온전한 몰입형 경험을 플레이어에게 제공합니다. 이를 통해 플레이어는 기억에 남을 색다른 순간을 경험하는 동시에 자신만의 이야기를 만들어 가며 강력한 주체감을 느끼게 됩니다.
@@ -38,7 +38,7 @@ AR은 실제 세계에 디지털 콘텐츠를 직접적으로 통합하여, 상�
 ![](https://github.com/Applifier/unity-ads/wiki/monetization/PlayableAd.png)
  
 ## Promo
-IAP Promo는 게임 전체에서 인앱 구매 기회를 제공하는 프로모션 에셋을 지원합니다. 게임 내 스토어로 트래픽을 유도하고 매력적인 상품으로 시선을 이끌어서 수익을 창출합니다. 간단히 플레이스먼트를 설정하고 상품 카탈로그를 구성하면 Unity의 머신러닝 데이터 모델이 정확한 시점에 적합한 플레이어에게 적절한 상품을 제공하는 복잡한 작업을 수행합니다.
+IAP Promo는 게임 전체에서 인앱 구매 기회를 제공하는 프로모션 에셋을 지원합니다. 게임 내 스토어로 트래픽을 유도하고 매력적인 오퍼로 시선을 이끌어서 수익을 창출합니다. 간단히 플레이스먼트를 설정하고 상품 카탈로그를 구성하면 Unity의 머신러닝 데이터 모델이 정확한 시점에 적합한 플레이어에게 적절한 상품을 제공하는 복잡한 작업을 수행합니다.
  
 - [Promo에 대해 알아보기](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromo.html)
 - [Promo 통합하기(Unity IAP 개발자)](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoIntegration.html)
