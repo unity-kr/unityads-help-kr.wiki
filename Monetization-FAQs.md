@@ -8,7 +8,7 @@
 #### [게임에서 특정 유형의 광고를 차단할 수 있나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Dashboard-guide#광고-콘텐츠-필터)
 #### [게임에서 특정 개발자의 광고를 차단할 수 있나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Dashboard-guide#광고-콘텐츠-필터)
 #### [하루에 이용 가능한 광고 수를 제한할 수 있나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-statistics#채우기-비율)
-#### [Unity Ads를 중재를 통해 구현할 수 있나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-Getting-Started)
+#### [Unity Ads를 Mediation을 통해 구현할 수 있나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-Getting-Started)
 
 ## 통계 FAQ
 #### [수익화 통계 보고서의 필드는 무엇을 의미하나요?](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-statistics#Unity-Ads-메트릭스-이해하기)
