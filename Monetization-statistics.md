@@ -38,7 +38,7 @@ CSV 포맷으로 직접 수익화 데이터를 제공해 주는 **수익화 통�
 2.	사용자가 서명된 URL로 `GET` 요청을 수행하면 서버는 요청 데이터를 CSV 포맷으로 메시지 본문에 담아서 응답을 보냅니다.
 
 ### 인증
-API는 Developer Dashboard의 키를 사용합니다. 다음 방법으로 키를 찾을할 수 있습니다.
+API는 Developer Dashboard의 키를 사용합니다. 다음 방법으로 키를 찾을 수 있습니다.
 
 1.	먼저 Developer Dashboard의 [**Operate** 탭](https://operate.dashboard.unity3d.com/)에서 조직 대시보드 화면을 순수하게 보는 상태(즉, 특정 프로젝트가 선택되어 있지 않은 상태)로 둡니다.
 2.	왼쪽 내비게이션에서 **Ad Data Export**(광고 데이터 익스포트)를 선택하여 옵션을 펼친 후 **API Access**(API 액세스)를 선택합니다.
