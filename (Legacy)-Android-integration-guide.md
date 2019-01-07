@@ -44,7 +44,7 @@ Dashboard에서 새로운 게임 프로젝트를 생성하십시오.
 1. GitHub에서 [최신 릴리스](https://github.com/Unity-Technologies/unity-ads-android/releases) 바이너리, 특히 **unity-ads.aar**을 다운로드합니다.
 2. Android Studio에서 기존 Android 프로젝트를 열거나 새로 생성합니다.
 3. 새로운 모듈을 추가하고 **unity-ads.aar**을 임포트합니다. "unity-ads" 등 모듈의 이름을 지정합니다.
-4. 앱의 Module Settings를 열고 "unity-ads” 모듈을 종속 관계로 추가합니다.
+4. 앱의 Module Settings를 열고 "unity-ads” 모듈을 종속 관계(dependency)로 추가합니다.
 5. Java Activity 파일에 다음 임포트 구문을 추가합니다.
     - `import com.unity3d.ads.IUnityAdsListener;`
     - `import com.unity3d.ads.UnityAds;`
