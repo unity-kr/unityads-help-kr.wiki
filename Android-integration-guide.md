@@ -43,7 +43,7 @@ Unity Ads가 활성화된 모든 프로젝트는 ‘`video`’(비보상형) 및
 #### Android Studio 사용
 1. Android Studio에서 기존 Android 프로젝트를 열거나 새로 생성합니다.
 2. 새로운 모듈을 추가하고 _unity-ads.aar_ 파일을 임포트합니다. “unity-ads" 등 모듈의 이름을 지정합니다.
-3. 프로젝트 화면에서 모듈을 오른쪽 클릭한 다음 **Open Module Settings** > **app**을 선택하고 "unity-ads" 모듈을 종속 관계로 추가합니다.
+3. 프로젝트 화면에서 모듈을 오른쪽 클릭한 다음 **Open Module Settings** > **app**을 선택하고 "unity-ads" 모듈을 종속 관계(dependency)로 추가합니다.
 4. Java Activity 파일에 다음 임포트 구문을 추가합니다.
 ```java
 import com.unity3d.services.IUnityServicesListener;
@@ -73,7 +73,7 @@ protected void onCreate (Bundle savedInstanceState) {
 }
 ```
 
-이 예제에서, `myActivity` 변수는 현재 Android Activity입니다. `unitGameID` 변수는 [Developer Dashboard에서 확인할 수 있는](https://unityads.unity3d.com/help/android/integration-guide-android#initializing-the-sdk) 프로젝트의 Game ID입니다. `myListener` 변수는 [`IUnityMonetizationListener`](https://unityads.unity3d.com/help/android/integration-guide-android#iunitymonetizationlistener) 콜백의 리스너입니다. `true` 부울 변수는 게임이 테스트 모드에 있음을 나타내며 테스트 광고만을 표시합니다.
+이 예제에서, `myActivity` 변수는 현재 Android Activity입니다. `unitGameID` 변수는 [Developer Dashboard에서 확인할 수 있는](https://unityads.unity3d.com/help/android/integration-guide-android#initializing-the-sdk) 프로젝트의 Game ID입니다. `myListener` 변수는 [`IUnityMonetizationListener`](https://unityads.unity3d.com/help/android/integration-guide-android#iunitymonetizationlistener) 콜백의 리스너입니다. SDK를 초기화하기 위해서 이 리스너를 반드시 구현해야 합니다. 어떻게 하는지를 알아보시려면 API를 확인해주세요. `true` boolean 변수는 게임이 테스트 모드에 있음을 나타내며 테스트 광고만을 표시합니다.
 
 ###기본(비보상형) 광고 구현
 [`PlacementContent`](https://unityads.unity3d.com/help/android/integration-guide-android#placementcontent)는 수익화 콘텐츠를 나타내며 플레이스먼트에서 표시할 수 있는 오브젝트입니다. 자세한 내용은 [콘텐츠 유형](https://unityads.unity3d.com/help/resources/content-types) 및 [개인화 플레이스먼트](https://unityads.unity3d.com/help/monetization/placements#personalized-placements)를 참조하세요. 표시할 준비가 된 콘텐츠를 [`getPlacementContent`](https://unityads.unity3d.com/help/android/integration-guide-android#getplacementcontent) 함수로 가져와 [`show`](https://unityads.unity3d.com/help/android/integration-guide-android#show) 함수로 표시하십시오. 예를 들면 다음과 같습니다.
@@ -267,7 +267,7 @@ public class UnityBannerExample extends Activity {
 
 프로젝트를 실행하고 광고가 잘 구현되었는지 테스트합니다.
 
-**참고**: 광고가 잘 통합되었는지 테스트하기 전에 테스트 모드를 활성화해야만 허위 플래깅을 방지할 수 있습니다.
+**참고**: 광고가 잘 통합되었는지 테스트하기 전에 테스트 모드를 활성화해야만 부정행위(fraud) 적발을 방지할 수 있습니다.
 
 ## 수익 최적화
 축하합니다. 이제 Unity Ads를 구현하셨습니다! 유니티의 목표는 사용자가 간편한 방법으로 수익을 최대화하는 것입니다. 이 점을 염두에 두고 다음 단계들을 살펴보십시오.
@@ -279,49 +279,16 @@ public class UnityBannerExample extends Activity {
 [맨 위로](#top)
 
 ## Android API 레퍼런스
-### `UnityServices`
+### `UnityMonetization`
+플레이스먼트 상태와 콘텐츠를 처리하는 델리게이트를 구현하는 정적 클래스입니다.
+
 #### `Initialize`
 런타임 시 게임에서 Unity Ads를 초기화합니다. 오류를 방지하려면 초기화는 게임 런타임 수명주기의 초반에, 가능하다면 부팅 시점에 수행하는 것이 좋습니다. 초기화는 광고 표시 시점 이전에 이루어져야 합니다.
 ```java
 public static void initialize (final Activity activity, final String gameId, final IUnityMonetizationListener listener, final boolean testMode);
 ```
 
-여기에서 `activity` 파라미터는 현재의 Android Activity입니다. 그리고 `gameID` 파라미터는 [Developer Dashboard에서 확인할 수 있는](https://unityads.unity3d.com/help/android/integration-guide-android#initializing-the-sdk) 프로젝트의 게임 ID입니다. `listener` 파라미터는 [`IUnityMonetizationListener`](https://unityads.unity3d.com/help/android/integration-guide-android#iunitymonetizationlistener) 콜백의 리스너입니다. `testMode` 파라미터는 게임이 테스트 모드 상태인지를 나타냅니다. `testMode`가 `true`이면, 테스트 광고만 볼 수 있습니다. `testMode`가 `false`이면, 라이브 광고를 볼 수 있습니다. 게임 출시 전까지는 테스트 모드를 사용하여 허위 플래깅을 방지하는 것이 좋습니다.
-
-#### `getDebugMode` 및 `setDebugMode`
-게임이 테스트 모드 상태인지 확인하거나 설정하는 메서드입니다.
-```java
-public static boolean getDebugMode ();
-
-public static void setDebugMode (boolean debugMode);
-```
-
-`getDebugMode` 함수는 게임이 테스트 모드일 때 `true`를, 그렇지 않으면 `false`를 반환합니다. `setDebugMode` 메서드를 통해서 `true`를 전달하면 테스트 모드를 활성화할 수 있고, `false`를 전달하면 비활성화할 수 있습니다.
-
-#### `isSupported`
-현재 장치가 Unity Ads를 지원하는지 확인합니다.
-```java
-public static boolean isSupported ();
-```
-
-장치에서 Unity Ads를 지원하는 경우 `true`를 반환하고 그렇지 않으면 `false`를 반환합니다.
-
-#### `getVersion`
-이 Unity Ads SDK의 문자열 버전을 반환합니다.
-```java
-public static String getVersion ();
-```
- 
-#### `isInitialized`
-Unity Ads가 초기화되었는지 확인합니다. 초기화 문제 디버그 시 유용할 수 있습니다.
-```java
-public static boolean isInitialized ();
-```
-
-Unity Ads가 초기화되었다면 `true`를, 그렇지 않으면 `false`를 반환합니다. 
-
-### `UnityMonetization`
-플레이스먼트 상태와 콘텐츠를 처리하는 델리게이트를 구현하는 정적 클래스입니다.
+여기에서 `activity` 파라미터는 현재의 Android Activity입니다. 그리고 `gameID` 파라미터는 [Developer Dashboard에서 확인할 수 있는](https://unityads.unity3d.com/help/android/integration-guide-android#initializing-the-sdk) 프로젝트의 게임 ID입니다. `listener` 파라미터는 [`IUnityMonetizationListener`](https://unityads.unity3d.com/help/android/integration-guide-android#iunitymonetizationlistener) 콜백의 리스너입니다. `testMode` 파라미터는 게임이 테스트 모드 상태인지를 나타냅니다. `testMode`가 `true`이면, 테스트 광고만 볼 수 있습니다. `testMode`가 `false`이면, 라이브 광고를 볼 수 있습니다. 게임 출시 전까지는 테스트 모드를 사용하여 부정행위(fraud) 적발을 방지하는 것이 좋습니다.
 
 #### `setListener`
 `PlacementContent` 콜백 이벤트에 대한 `IUnityMonetizationListener`를 설정합니다.
@@ -342,7 +309,7 @@ public static IUnityMonetizationListener getListener ();
 이 함수는 해당 플레이스먼트에서 `PlacementContent` 오브젝트를 이용할 수 있으며 표시할 준비가 되었다는 것을 사용자에게 알립니다.
 
 #### `onPlacementContentChanged`
-이 함수는 준비된 `PlacementContent` 오브젝트의 상태가 새로고침으로 인해 변경된 시간을 알립니다. 
+이 함수는 준비된 `PlacementContent` 오브젝트의 새로고침으로 인해 상태가 변경이 되면 알립니다. 
 
 `IUnityMonetizationListener` 구현 예제
 ```java
