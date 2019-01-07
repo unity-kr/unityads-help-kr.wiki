@@ -1,5 +1,5 @@
 # (레거시) 광고 통합
-**참고**: 이 레거시 가이드에서는 지금도 완전하게 지원되는 `Advertisement` API를 이용하여 C#으로 Unity Ads를 통합하는 방법을 소개합니다. 그렇지만 유니티는 [SDK versions 3.0+](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123) 버전에서 제공하는 `Monetization` API의 고급 최적화 기능을 사용할 것을 권장합니다. 자세한 내용은 [여기](https://unityads.unity3d.com/help/unity/integration-guide-unity)를 클릭하세요. 
+**참고**: 이 레거시 가이드에서는 지금도 완전하게 지원되는 `Advertisement` API를 이용하여 C#으로 Unity Ads를 통합하는 방법을 소개합니다. 그렇지만 유니티는 고급 최적화 기능을 이용하기 위해서 [SDK versions 3.0+](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123) 버전에서 제공하는 `Monetization` API를 사용할 것을 권장합니다. 자세한 내용은 [여기](https://unityads.unity3d.com/help/unity/integration-guide-unity)를 클릭하세요. 
 
 ## 대상 빌드 설정
 [빌드 설정 창](https://docs.unity3d.com/2018.1/Documentation/Manual/BuildSettings.html)을 사용하여 프로젝트를 지원 플랫폼에 맞게 구성하십시오.
@@ -41,7 +41,7 @@ SDK를 초기화하려면, 해당 플랫폼의 프로젝트에 있는 게임 ID�
 
 ![](https://github.com/Applifier/unity-ads/wiki/unity/GameID.png)
 
-게임 스크립트 헤더에 [`UnityEngine.Advertisement`](https://docs.unity3d.com/2018.1/Documentation/ScriptReference/Advertisements.Advertisement.html) 네임스페이스를 포함합니다. `Initialize` 함수를 사용하여 게임 런타임 수명주기 초반에, 가능하다면 실행 시 SDK를 초기화하십시오. 예:
+게임 스크립트 헤더에 [`UnityEngine.Advertisement`](https://docs.unity3d.com/2018.1/Documentation/ScriptReference/Advertisements.Advertisement.html) 네임스페이스를 포함합니다. `Initialize` 함수를 사용하여 게임 런타임 수명주기 초반에, 가능하다면 게임 시작시 SDK를 초기화하십시오. 예:
 ```java
 using UnityEngine.Advertisement;
 
@@ -101,7 +101,7 @@ void HandleShowResult (ShowResult result)
 1.	**Game Object** > **UI** > **Button**을 선택하여 [씬](https://docs.unity3d.com/Manual/UsingTheSceneView.html)에 버튼을 추가합니다.
 2.	씬에 추가한 버튼을 선택한 다음 [인스펙터](https://docs.unity3d.com/Manual/UsingTheInspector.html)를 사용하여 스크립트 컴포넌트를 버튼에 추가합니다. (인스펙터에서 **Add Component** > **New Script**를 선택합니다.) 클래스 이름과 일치하도록 스크립트 이름을 UnityAdsButton으로 지정합니다.
 3.	[스크립트를 열고](https://docs.unity3d.com/Manual/CreatingAndUsingScripts.html) 다음 코드를 추가합니다.  
-**참고**: 엔진이 통합된 Ads SDK를 사용하는 경우, `ONLY NECESSARY FOR ASSET PACKAGE INTEGRATION` 표시가 있는 두 개의 코드 섹션을 삭제해야 합니다.  
+**참고**: 엔진에 통합된 Ads SDK를 사용하는 경우, `ONLY NECESSARY FOR ASSET PACKAGE INTEGRATION` 표시가 있는 두 개의 코드 섹션을 삭제해야 합니다.  
 ```java
 using UnityEngine;
 using UnityEngine.UI;
