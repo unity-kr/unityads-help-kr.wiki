@@ -7,7 +7,7 @@
 3. 대시보드에서 [IAP Promo를 구성](https://docs.unity3d.com/2018.2/Documentation/Manual/IAPPromoPromotions.html)합니다. 
 4. [`USRVUnityPurchasing` API](https://unityads.unity3d.com/help/ios/purchasing-integration-ios#usrvunitypurchasing)를 사용하여 게임 코드에서 구매 어댑터를 구현합니다.
 5. 구매 어댑터 내에서 [게임 로직 및 구매 이벤트를 구현](https://unityads.unity3d.com/help/ios/purchasing-integration-ios#implementing-the-purchasing-adapter)합니다.
-6. 구매 어댑터와 수익화 SDK를 [초기화](https://unityads.unity3d.com/help/ios/purchasing-integration-ios#initializing-the-purchasing-adapter-and-sdk)합니다.
+6. 구매 어댑터와 수익화(Monetization) SDK를 [초기화](https://unityads.unity3d.com/help/ios/purchasing-integration-ios#initializing-the-purchasing-adapter-and-sdk)합니다.
 
 ## 구현
 다음은 iOS를 사용하는 Objective-C 개발자를 위한 지침입니다. 
@@ -65,7 +65,7 @@ SDK는 `loadProducts`를 호출하여 이용할 수 있는 제품 목록을 가�
 
 거래가 성공하면 [`UPURTransactionDetails`](https://unityads.unity3d.com/help/ios/purchasing-integration-ios#upurtransactiondetails) 오브젝트를 사용하여 `UnityPurchasingTransactionCompletionHandler `함수를 호출합니다. 
 
-거래가 성공하면 [`UPURTransactionError`](https://unityads.unity3d.com/help/ios/purchasing-integration-ios#upurtransactionerror) 오브젝트를 사용하여 `UnityPurchasingTransactionErrorHandler` 함수를 호출합니다.
+거래가 실패하면 [`UPURTransactionError`](https://unityads.unity3d.com/help/ios/purchasing-integration-ios#upurtransactionerror) 오브젝트를 사용하여 `UnityPurchasingTransactionErrorHandler` 함수를 호출합니다.
 
 마지막으로 `[USRVUnityPurchasing setDelegate: [[MyPurchasing alloc] init]]`을 사용하여 델리게이트를 설정합니다.
 
