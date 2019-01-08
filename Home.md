@@ -48,4 +48,4 @@
 * [광고주 자주 묻는 질문](https://github.com/unity-kr/unityads-help-kr/wiki/Advertising-FAQs)
 
 ### 도와주세요
-* 연락처
+* [연락처](https://github.com/unity-kr/unityads-help-kr/wiki/Contact-us)
