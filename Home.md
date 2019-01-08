@@ -9,7 +9,7 @@
 
 ### 유니티
 * [유니티 통합 가이드](https://github.com/unity-kr/unityads-help-kr/wiki/Integration-guide-for-Unity)
-* [맞춤형 구매 통합](https://github.com/unity-kr/unityads-help-kr/wiki/Custom-purchasing-integration)
+* [커스텀 구매 통합](https://github.com/unity-kr/unityads-help-kr/wiki/Custom-purchasing-integration)
 * [(구버전) 광고 통합 가이드](https://github.com/unity-kr/unityads-help-kr/wiki/(Legacy)-Ads-integration)
 
 ### iOS
