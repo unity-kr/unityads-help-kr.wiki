@@ -3,7 +3,7 @@
 
 # Unity Developer Network 계정 만들기
 Unity Developer Network(UDN)계정을 먼저 만듭니다. 만약 이미 계정이 있으시다면, 이 과정은 스킵 하셔도 됩니다.
-1. 여기를 클릭하여 Unity ID 로그인 페이지에 접속하고, create an account를 선택해주세요
+1. [여기](https://id.unity.com/)를 클릭하여 Unity ID 로그인 페이지에 접속하고, create an account를 선택해주세요
 2. ID와 비밀번호를 생성해주세요
 3. 이메일을 통해 계정 생성 확인을 해주세요
 4. 대시보드에서 Acquire 탭을 클릭하여 앱을 등록하고 캠페인을 생성합니다.
