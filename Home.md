@@ -45,7 +45,7 @@
 * [캠페인 최적화 하기](https://github.com/unity-kr/unityads-help-kr/wiki/Optimizing-Campaigns)
 * [Audience Pinpointer](https://github.com/unity-kr/unityads-help-kr/wiki/Audience-Pinpointer)
 * [Server to Server 설치 트래킹](https://github.com/unity-kr/unityads-help-kr/wiki/Server-to-Server-(S2S)-Install-Tracking)
-* 인스톨 이후 이벤트 유니티에 보내기
+* [인스톨 이후 이벤트 유니티에 보내기](https://github.com/unity-kr/unityads-help-kr/wiki/Passing-post-install-events-to-Unity)
 * [광고 통계 API](https://github.com/unity-kr/unityads-help-kr/wiki/Advertising-Statistics-API)
 * [광고주 자주 묻는 질문](https://github.com/unity-kr/unityads-help-kr/wiki/Advertising-FAQs)
 
