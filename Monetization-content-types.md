@@ -30,10 +30,8 @@ AR은 실제 세계에 디지털 콘텐츠를 직접적으로 통합하여, 상�
 ## 플레이어블(Playable) 광고
 플레이어블 광고는 플레이어가 광고 콘텐츠에 참여하여 상호작용할 수 있는 광고 유닛입니다. 보상형 및 비보상형 플레이스먼트에서 플레이어블 광고를 실행할 수 있습니다.
 
-- [Unity Ads 구현하기(Unity 개발자)](https://unityads.unity3d.com/help/unity/integration-guide-unity)
-- [Unity Ads 구현하기(네이티브 iOS 개발자)](https://unityads.unity3d.com/help/ios/integration-guide-ios)
-- [Unity Ads 구현하기(네이티브 Android 개발자)](https://unityads.unity3d.com/help/android/integration-guide-android)
 - [플레이스먼트 알아보기](https://unityads.unity3d.com/help/monetization/placements)
+- [플레이어블 광고 예제](https://github.com/Applifier/unity-ads/wiki/monetization/PlayableAd.png)
 
 ![](https://github.com/Applifier/unity-ads/wiki/monetization/PlayableAd.png)
  
