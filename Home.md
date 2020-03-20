@@ -4,7 +4,7 @@
 
 ### 수익화 
 * [시작하기](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-Getting-Started)
-* [Plcements](https://github.com/unity-kr/unityads-help-kr/wiki/Placements)
+* [Placements](https://github.com/unity-kr/unityads-help-kr/wiki/Placements)
 * [수익화 컨텐츠 종류](https://github.com/unity-kr/unityads-help-kr/wiki/Monetization-content-types)
 
 ### 유니티
